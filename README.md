@@ -1,0 +1,55 @@
+# A股因子文献库 · 因子原文与 IC/ICIR 排名
+
+站点：**https://hanming-c.github.io/factor-lit/**
+
+- 文献 **48** 篇；按收录标准分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、表格为图片 **7** 篇、背景资料 **17** 篇
+- 原文 PDF **46** 份，合计 **109.2 MB**（位于 `pdf/` 目录）
+- 因子测试可核对行数 **1798** 行
+- 生成时间：2026-12-10 11:01
+
+## 收录标准
+
+参照 **《【华泰金工】多因子11：华泰单因子测试之海量技术因子》(2019-05-21)**：
+一篇文献必须能落到「**具体因子介绍 + IC / ICIR 排名**」。只罗列因子名、或只给定性结论的文献不收录。
+
+## 可信度加权（0–100）
+
+五个维度各 0–10 分，加权求和 ×10：
+
+| 维度 | 权重 | 判据 |
+|---|---|---|
+| 机构层级 institution | 30% | 头部券商金工 / 顶刊 / NBER / QS 世界前 100 高校 = 9–10；中型券商 / QS 101–300 = 7–8；其他 = 4–6 |
+| 学术与产业声望 reputation | 25% | 被后续研报或论文沿用、有执业资质编号、进入公开因子库或教学材料 |
+| 可复现性 reproducibilty | 20% | 是否给出完整 IC / ICIR / 分层 / 多空收益等可核对结果；只给定性结论 ≤4 |
+| 方法透明度 transparency | 15% | 因子公式 / 数据口径 / 样本期 / 成本假设 四项各 +1.5（基准 4） |
+| 影响力 influence | 10% | 被谁引用、是否形成事实标准 |
+
+分级：**A ≥80**、**B 65–79**、**C 45–64**、**D <45**。
+
+## 目录结构
+
+```
+index.html          # 站点首页（数据内嵌，无外部依赖）
+pdf/                # 全部原始文献（规范命名，站内链接指向这里）
+literature.json     # 条目元数据（评分、因子表、sha256）
+README.md
+```
+
+## 更新方式
+
+```bash
+# 1) 新增一篇（下载原文 / 去重 / 抓 IC 表 / 打分 / 重建站点）
+python3 ~/Desktop/agentmatrix-research/scripts/lit/add_paper.py   --title "《标题》" --institution "机构" --type "卖方深度研报"   --date 2019-05-21 --authors "作者" --url <原文PDF直链> --note "要点"
+
+# 2) 全库发布（需要 PAT：$GITHUB_PAT 或 ~/.hermes/secrets/github_pat）
+python3 ~/Desktop/agentmatrix-research/scripts/lit/publish_library.py --dry-run   # 先看清单
+python3 ~/Desktop/agentmatrix-research/scripts/lit/publish_library.py
+```
+
+没有 PAT 时用网页上传：`https://github.com/Hanming-C/factor-lit/upload/main`（拖 `~/Desktop/factor-lit/` 里的**内容**，不是文件夹本身）。
+
+## 统计
+
+按机构：华泰证券金融工程 40、Journal of Financial Economics 1、NBER Working Paper 1、海通证券金工 1、申万宏源金工 1、东方证券金工 1、浙商证券金工 1、西南大学学报（自然科学版） 1、Tushare Pro 官方文档 1
+
+按可信度分级：A 5 篇、B 39 篇、C 4 篇
