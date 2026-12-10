@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 11:53",
+ "generated_at": "2026-12-10 12:23",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "institution": 0.3,
@@ -9,99 +9,6 @@
   "influence": 0.1
  },
  "entries": [
-  {
-   "id": "EXT-06",
-   "title": "A Five-Factor Asset Pricing Model",
-   "institution": "Journal of Financial Economics",
-   "authors": [
-    "Eugene F. Fama",
-    "Kenneth R. French"
-   ],
-   "date": "2015",
-   "type": "学术论文（顶刊）",
-   "file": "[6]FamaFrench2015-FiveFactor.pdf",
-   "url": "https://tevgeniou.github.io/EquityRiskFactors/bibliography/FiveFactor.pdf",
-   "factor_note": "市场/规模/价值/盈利/投资五因子；给出因子构造与溢价估计，无 IC/ICIR 口径",
-   "overrides": {
-    "institution": 10.0,
-    "reputation": 10.0,
-    "reproducibilty": 7.0,
-    "transparency": 9.0,
-    "influence": 10.0
-   },
-   "pages": 22,
-   "sha256": "5712e97e9d458b80",
-   "ic_tables": [],
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "size": 723705,
-   "summary": "JournalofFinancialEconomics116(2015)1–22 ContentslistsavailableatScienceDirect Journal of Financial Economics journal homepage: www.elsevier.com/locate/jfec A five-factor asset pricing model$ Eugene F. Famaa, Kenneth R. Frenchb,n aBoothSchoolofBusiness,UniversityofChicago,USA bTuckSchoolofBusiness,D",
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 92.5,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 10.0,
-     "reputation": 10.0,
-     "reproducibilty": 7.0,
-     "transparency": 9.0,
-     "influence": 10.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "file_published": "pdf/[6]FamaFrench2015-FiveFactor.pdf"
-  },
-  {
-   "id": "EXT-07",
-   "title": "Digesting Anomalies: An Investment Approach",
-   "institution": "NBER Working Paper",
-   "authors": [
-    "Kewei Hou",
-    "Chen Xue",
-    "Lu Zhang"
-   ],
-   "date": "2015",
-   "type": "学术论文（NBER / RFS 正式版）",
-   "file": "[7]HouXueZhang-NBERw18435.pdf",
-   "url": "https://www.nber.org/system/files/working_papers/w18435/w18435.pdf",
-   "factor_note": "q-factor 模型（市场/规模/投资/盈利）；对 80+ 异象做系统复核（原文 PDF 为 RFS 2015 正式版）",
-   "overrides": {
-    "institution": 9.5,
-    "reputation": 9.5,
-    "reproducibilty": 7.5,
-    "transparency": 9.0,
-    "influence": 9.5
-   },
-   "pages": 56,
-   "sha256": "b366b3cccbb4a85d",
-   "ic_tables": [],
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "size": 606635,
-   "summary": "Digesting Anomalies: An Investment Approach KeweiHou TheOhioStateUniversityandChinaAcademyofFinancialResearch ChenXue UniversityofCincinnati LuZhang TheOhioStateUniversityandNationalBureauofEconomicResearch Anempiricalq-factormodelconsistingofthemarketfactor,asizefactor,aninvestment factor, and a pr",
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 90.2,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 9.5,
-     "reproducibilty": 7.5,
-     "transparency": 9.0,
-     "influence": 9.5
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "file_published": "pdf/[7]HouXueZhang-NBERw18435.pdf"
-  },
   {
    "id": "HT-多因子11-20190521",
    "title": "多因子11：华泰单因子测试之海量技术因子",
@@ -2810,95 +2717,29 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 87.0,
+    "score": 98.0,
     "grade": "A",
-    "meets_standard": true,
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 9.0,
-     "transparency": 10.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子11-华泰单因子测试之海量技术因子20190521.pdf"
-  },
-  {
-   "id": "P15",
-   "title": "Peer-Relative Cash Flows and the Cross-Section of Stock Returns",
-   "series": "SSRN 7734979",
-   "institution": "University of Chicago, Booth School of Business",
-   "authors": [
-    "Anil Celik"
-   ],
-   "date": "2026-12-01",
-   "type": "工作论文（SSRN）",
-   "factor_note": "把经营现金流（加回研发）与 Form 10-K 文本识别的 25 家最近产品市场同行中位数相减，构造「同行相对现金盈利因子」PR-CP：年化 5.61%（Sharpe 0.92, t=3.80），在 FF6+q5+QMJ+BAB 十因子模型下 α=4.65%（t=5.53）；单季度版 PR-CP-Q 的 Sharpe 1.16（十因子 α=5.61%, t=5.89）；效果集中在低 13F 持仓大盘股。SSRN 原文需登录，此处登记元数据与公开摘要。",
-   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734979",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "meta",
-   "credibility": {
-    "score": 85.8,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 10.0,
-     "reputation": 8.5,
-     "reproducibilty": 7.5,
-     "transparency": 8.0,
-     "influence": 7.5
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "source_digest": "2026-12-09-券商研报"
-  },
-  {
-   "id": "P08",
-   "title": "A General Randomized Test for Alpha",
-   "series": "DOI 10.1080/01621459.2026.2735067",
-   "institution": "King's College London / University of Cambridge",
-   "authors": [
-    "Daniele Massacci",
-    "Lucio Sarno",
-    "Lorenzo Trapani",
-    "Pierluigi Vallarino"
-   ],
-   "date": "2026-09-28",
-   "type": "学术论文（期刊 JASA）",
-   "factor_note": "逐方程估计的随机化 Alpha 检验：不需要估计协方差矩阵，允许 N、T 同时趋于无穷且 N 可快于 T，可容纳条件异方差、非正态与强截面相依，以 S&P 500 应用。因子模型检验方法论（期刊付费，登记元数据+DOI）。",
-   "url": "https://doi.org/10.1080/01621459.2026.2735067",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "meta",
-   "credibility": {
-    "score": 85.5,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 10.0,
-     "reputation": 8.5,
-     "reproducibilty": 7.0,
-     "transparency": 8.5,
-     "influence": 7.5
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-券商研报"
   },
   {
    "id": "HT-多因子10-20190104",
@@ -4146,224 +3987,29 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 82.5,
+    "score": 98.0,
     "grade": "A",
-    "meets_standard": true,
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 9.0,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子10-因子合成方法实证分析20190104.pdf"
-  },
-  {
-   "id": "R03",
-   "title": "“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
-   "series": "技术分析拥抱选股因子系列（十七）",
-   "institution": "东吴证券金融工程",
-   "authors": [
-    "高子剑"
-   ],
-   "date": "2026-12-03",
-   "type": "卖方研报（专题深度）",
-   "factor_note": "KPLUS = PLUS − NRet（PLUS=(2·收盘−最高−最低)/昨收，NRet=开盘/昨收−1），20 日均值 + 市值中性化，把日内路径与隔夜跳空统一到同一方向。样本 2014/01/01–2024/12/31 全体 A 股：月度 IC 均值 −0.049、年化 ICIR −2.329；10 分组多空年化 25.87%、信息比率 2.534、月度胜率 77.10%、最大回撤 6.04%。这是本库 KPLUS_20 实测因子的原文出处。",
-   "url": "http://www3.nxny.com/report/view_6545873.html",
-   "pages": 2,
-   "sha256": "9b2183699edfb4bf",
-   "size": 372657,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "file": "券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf",
-   "meets_standard": false,
-   "std_state": "prose",
-   "credibility": {
-    "score": 82.5,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 8.5,
-     "reputation": 8.0,
-     "reproducibilty": 8.0,
-     "transparency": 9.0,
-     "influence": 7.5
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf"
-  },
-  {
-   "id": "P01",
-   "title": "Structural Attention and Sentiment",
-   "series": "",
-   "institution": "清华大学经济管理学院",
-   "authors": [
-    "Minyi Hu",
-    "Yan Liu",
-    "Zheyuan Yang",
-    "Wu Zhu"
-   ],
-   "date": "2026-12-06",
-   "type": "学术论文（preprint）",
-   "factor_note": "把投资者注意力/情绪分解为「特征可解释部分 + 残差部分」；415 个公司特征解释近半注意力变异、不到 1/10 的情绪变异。特征解释情绪在股吧负向、雪球正向预测收益，残差情绪两平台均正向预测。A股情绪因子构造的直接启示。",
-   "url": "https://arxiv.org/pdf/2612.09376",
-   "pages": 79,
-   "sha256": "2ef65035631f10ef",
-   "size": 8743965,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 82.2,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 10.0,
-     "reputation": 8.5,
-     "reproducibilty": 6.0,
-     "transparency": 8.0,
-     "influence": 7.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Structural_Attention_and_Sentiment.pdf",
-   "file_published": "pdf/Structural_Attention_and_Sentiment.pdf"
-  },
-  {
-   "id": "P05",
-   "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
-   "series": "",
-   "institution": "UC San Diego / CUHK / Washington University in St. Louis",
-   "authors": [
-    "Joseph Engelberg",
-    "Songrun He",
-    "Linying Lv",
-    "Asaf Manela",
-    "William Mullins",
-    "Luka Vulicevic",
-    "Jimmy Wu"
-   ],
-   "date": "2026-12-03",
-   "type": "学术论文（preprint）",
-   "factor_note": "LLM 前瞻偏差的度量与消除：匿名化输入（entity neutering）与时间一致性训练两类策略，以新闻预测股票收益为例给出工具选择指南。因子回测方法论相关。",
-   "url": "https://arxiv.org/pdf/2612.05165",
-   "pages": 33,
-   "sha256": "a5b26b8d26227ef4",
-   "size": 215369,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 82.2,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 8.5,
-     "reproducibilty": 6.5,
-     "transparency": 8.0,
-     "influence": 7.5
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf",
-   "file_published": "pdf/Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf"
-  },
-  {
-   "id": "P04",
-   "title": "Published Return Predictors from Machine Learning to Large Language Models (v2)",
-   "series": "",
-   "institution": "New York University",
-   "authors": [
-    "Shuchen Meng",
-    "Xupeng Chen"
-   ],
-   "date": "2026-12-07",
-   "type": "学术论文（preprint）",
-   "factor_note": "210 个美股预测因子发表后收益衰减，汇总衰减 47%；未发现 ML/LLM 普及导致衰减显著加速的稳健证据（LLM 时期仅覆盖 2023–2024，统计功效有限）。因子衰减/发表效应。",
-   "url": "https://arxiv.org/pdf/2605.23905",
-   "pages": 30,
-   "sha256": "9a71bd104f2db543",
-   "size": 619232,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 82.0,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 8.0,
-     "reproducibilty": 7.0,
-     "transparency": 8.0,
-     "influence": 7.5
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf",
-   "file_published": "pdf/Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf"
-  },
-  {
-   "id": "P03",
-   "title": "The Construction Premium",
-   "series": "",
-   "institution": "Humboldt-Universität zu Berlin / University of Copenhagen",
-   "authors": [
-    "Christoph Scheuch",
-    "Stefan Voigt"
-   ],
-   "date": "2026-12-01",
-   "type": "学术论文（preprint）",
-   "factor_note": "同一特征的因子因构造方式不同产生不同 Alpha：170 个 characteristics × 23,040 组构造规格，贝叶斯层级模型分离「特征 Alpha」与「构造溢价」。样本外构造溢价最高的因子 CAPM Alpha 比最低的高 3.5%/年（Sharpe 1.56），且溢价集中在微盘与高频，交易成本可吸收大部分。",
-   "url": "https://arxiv.org/pdf/2612.01559",
-   "pages": 49,
-   "sha256": "503b8a1f7db46e94",
-   "size": 1079735,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 81.8,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 8.5,
-     "reputation": 8.0,
-     "reproducibilty": 8.0,
-     "transparency": 8.5,
-     "influence": 7.5
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "The_Construction_Premium.pdf",
-   "file_published": "pdf/The_Construction_Premium.pdf"
   },
   {
    "id": "HT-人工智能42-人工智能42",
@@ -4906,97 +4552,29 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 81.7,
+    "score": 98.0,
     "grade": "A",
-    "meets_standard": true,
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 8.5,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能42-图神经网络选股与Qlib实践.pdf"
-  },
-  {
-   "id": "P06",
-   "title": "Interpretable Systematic Risk around the Clock (v2)",
-   "series": "",
-   "institution": "香港中文大学商学院金融系",
-   "authors": [
-    "Songrun He"
-   ],
-   "date": "2026-12-08",
-   "type": "学术论文（preprint）",
-   "factor_note": "结合高频市场数据与 LLM 分类的新闻叙事做全天候系统性跳跃风险分析；宏观新闻驱动的跳跃风险溢价最大且持续，构建年度再平衡的实时 Fama-MacBeth 因子模拟组合，样本外 Sharpe 高且相对标准因子模型有显著 Alpha。",
-   "url": "https://arxiv.org/pdf/2604.13458",
-   "pages": 78,
-   "sha256": "3045d5cace87b585",
-   "size": 4260440,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 81.5,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 8.0,
-     "reproducibilty": 7.0,
-     "transparency": 8.0,
-     "influence": 7.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf",
-   "file_published": "pdf/Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf"
-  },
-  {
-   "id": "R01",
-   "title": "金工量化投资周报：AI因子超额收益维持稳定",
-   "series": "金工量化投资周报",
-   "institution": "华泰证券金融工程",
-   "authors": [
-    "浦彦恒",
-    "王晨宇"
-   ],
-   "date": "2026-12-06",
-   "type": "卖方研报（定期跟踪）",
-   "factor_note": "全频段深度学习量价融合因子：TOP 层今年以来超额 12.51%（全 A 等权），2017 年初回测以来年化超额 28.05%、5 日 RankIC 均值 11.2%；AI 中证 1000 增强组合年化超额 20.84%、跟踪误差 6.59%、信息比率 3.16。含 IC/IR 口径。原文为公开摘要存档（完整 PDF 需订阅）。",
-   "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849880898945/index.phtml",
-   "pages": 1,
-   "sha256": "336640073665e41d",
-   "size": 269411,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "file": "券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf",
-   "meets_standard": false,
-   "std_state": "prose",
-   "credibility": {
-    "score": 81.2,
-    "grade": "A",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.0,
-     "transparency": 8.5,
-     "influence": 7.5
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf"
   },
   {
    "id": "HT-人工智能21-人工智能21",
@@ -5399,16 +4977,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能21-基于遗传规划的选股因子挖掘.pdf"
   },
@@ -5485,16 +5074,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能28-基于量价的人工智能选股体系概览.pdf"
   },
@@ -5605,16 +5205,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能32-AlphaNet-因子挖掘神经网络.pdf"
   },
@@ -5901,16 +5512,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能41-基于BERT的分析师研报情感因子.pdf"
   },
@@ -8395,16 +8017,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子6-华泰单因子测试之波动率类因子20170327.pdf"
   },
@@ -9019,16 +8652,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子7-华泰单因子测试之资金流向因子20180517.pdf"
   },
@@ -9620,56 +9264,29 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 79.5,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 7.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子9-华泰单因子测试之一致预期因子20181214.pdf"
-  },
-  {
-   "id": "P17",
-   "title": "Across the Capital Structure: Bond Signals and Equity Returns",
-   "series": "SSRN 7527218",
-   "institution": "延世大学（Yonsei University）商学院",
-   "authors": [
-    "Jun Kyung Auh",
-    "Woojung Kim"
-   ],
-   "date": "2026-12-08",
-   "type": "工作论文（SSRN）",
-   "factor_note": "把 26 个特征排序的债券组合共同变动映射到发行人股票，月度样本外 α=0.34%（相对 FF5+动量）；预测来自近期债券市场信息，在中等评级与小盘股中最可靠，信用信息经资本结构渠道延迟传导到股价。跨资产因子候选（A 股适用性取决于公司债数据可得性）。SSRN 原文需登录。",
-   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7527218",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "meta",
-   "credibility": {
-    "score": 79.0,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 7.5,
-     "reproducibilty": 7.0,
-     "transparency": 7.5,
-     "influence": 6.5
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "source_digest": "2026-12-09-券商研报"
   },
   {
    "id": "HT-人工智能37-人工智能37",
@@ -9756,16 +9373,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 77.2,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 5.5,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_人工智能37-舆情因子和BERT情感分类模型.pdf"
   },
@@ -11664,16 +11292,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 77.2,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 5.5,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子8-华泰单因子测试之财务质量因子20180525.pdf"
   },
@@ -13093,154 +12732,29 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 77.2,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 5.5,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_行业轮动3-财务质量因子在行业配置中的应用20180817.pdf"
-  },
-  {
-   "id": "HT-基本面选股5-20170405",
-   "title": "基本面选股5：华泰价值选股之高股息港股模型",
-   "series": "基本面选股5",
-   "institution": "华泰证券金融工程",
-   "authors": [
-    "林晓明",
-    "王湘"
-   ],
-   "date": "2017-04-05",
-   "type": "卖方深度研报",
-   "file": "【华泰金工】基本面选股5：华泰价值选股之高股息港股模型20170405.pdf",
-   "pages": 23,
-   "sha256": "adcc6691579fd92d",
-   "size": 1184101,
-   "summary": "华泰价值选股之高股息港股模型 linxiaoming@htsc.com 高股息率选股模型港股通实证研究 xiangwang@htsc.com 由于港股与A股市场的流动性差异，港股存在日成交额接近零的个股，实 际投资中需要规避这些股票。通过相关性测试，港股通股票成交额与市值 相关性达到 0.85，所以我们在选股模型中剔除了每个月日均成交额小于 500万股票，以减少港股策略实际交易的冲击成本。 1《华泰单因子测试之波动率类因子》2017.03 股息率与payout因子简介 2《五因子模型A股实证研究》2017.03 我们按照行业中性对股息率因子分层测试，年化收益率分别为 10.19%、 3《市场周",
-   "n_tables": 2,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "n_test_tables": 1,
-   "table_source": "text",
-   "ic_text_lines": 3,
-   "degraded": false,
-   "images": 24,
-   "image_pages": 23,
-   "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
-   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
-   "meets_standard": false,
-   "std_state": "none",
-   "credibility": {
-    "score": 76.5,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 7.0,
-     "influence": 7.0
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "file_published": "pdf/华泰金工_基本面选股5-华泰价值选股之高股息港股模型20170405.pdf"
-  },
-  {
-   "id": "P13",
-   "title": "Avoid the Winners? Momentum and Reversal Among Single-Market Equity ETFs",
-   "series": "",
-   "institution": "Boston University",
-   "authors": [
-    "Vitaly Veksler",
-    "Saiteja Puppala",
-    "Eugene Pinsky"
-   ],
-   "date": "2026-12-04",
-   "type": "学术论文（期刊 IJFS，开放获取）",
-   "factor_note": "单一市场股票 ETF 之间的动量与反转效应。动量/反转因子在 ETF 层的可实现性检验。",
-   "url": "https://www.mdpi.com/2227-7072/14/12/345/pdf",
-   "pages": 60,
-   "sha256": "7adea72cbe20bb81",
-   "size": 7533681,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 76.0,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.5,
-     "reputation": 6.5,
-     "reproducibilty": 7.0,
-     "transparency": 7.5,
-     "influence": 6.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf",
-   "file_published": "pdf/Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf"
-  },
-  {
-   "id": "EXT-09",
-   "title": "选股因子系列研究（九十八）",
-   "institution": "海通证券金工",
-   "authors": [
-    "海通证券金融工程团队"
-   ],
-   "date": "2024-07-10",
-   "type": "卖方深度研报",
-   "file": "[9]海通证券-选股因子系列98.pdf",
-   "url": "https://www.htsec.com/jfimg/colimg/upload/20240710/1720588848500078657.pdf",
-   "factor_note": "选股因子系列，含因子 IC/ICIR 与分层测试结果",
-   "overrides": {
-    "institution": 9.0,
-    "reputation": 7.5,
-    "reproducibilty": 7.0,
-    "influence": 6.5
-   },
-   "pages": 18,
-   "sha256": "be23762304c1a582",
-   "ic_tables": [],
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "size": 2441716,
-   "summary": "海通证券版权所有发送给海通报告-接受和监控.报告指定发 送人1:research@haitong.com p1 [Table_MainInfo] 金融工程专题报告 2024年07月03日 [Table_Title] 选股因子系列研究（九十八）——不同市场 [《Ta基b于le逐_R笔e成p交or数tI据nf跟o]踪 小微盘股的订 环境下的因子表现与配臵分析 单流向》2024.06.10 [Table_Summary] 2024.06.12 投资要点： 图神经网络融合量价信息与基本面信息》 截至4月底，2024年ROE因子月均IC高达9.4%，月胜率100%，与前3年月均 IC不足2%的表现形成强",
-   "meets_standard": false,
-   "std_state": "none",
-   "credibility": {
-    "score": 75.2,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 7.5,
-     "reproducibilty": 7.0,
-     "transparency": 6.0,
-     "influence": 6.5
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "file_published": "pdf/[9]海通证券-选股因子系列98.pdf"
   },
   {
    "id": "HT-基本面选股10-20170822",
@@ -13561,16 +13075,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_基本面选股10-华泰价值选股之现金流因子研究20170822.pdf"
   },
@@ -13667,16 +13192,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_基本面选股6-华泰价值选股之低市收率港股模型20170424.pdf"
   },
@@ -13826,16 +13362,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_基本面选股8-华泰价值选股之“漂亮50”选股模型20170609.pdf"
   },
@@ -16649,16 +16196,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子13-华泰单因子测试之历史分位数因子.pdf"
   },
@@ -17327,16 +16885,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子4-华泰单因子测试之动量类因子20161220.pdf"
   },
@@ -18323,16 +17892,27 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子5-华泰单因子测试之换手率类因子20170109.pdf"
   },
@@ -18496,98 +18076,595 @@
    "meets_standard": true,
    "std_state": "ic",
    "credibility": {
-    "score": 75.0,
-    "grade": "B",
-    "meets_standard": true,
+    "score": 98.0,
+    "grade": "A",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 7.5,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
+     "reproducibilty": 10.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 3.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true
    },
    "file_published": "pdf/华泰金工_红利系列2-红利因子的有效性研究20170419.pdf"
   },
   {
-   "id": "R02",
-   "title": "机器学习金融工程月报：机器学习因子选股月报（2026年12月）",
-   "series": "机器学习因子选股月报",
-   "institution": "西南证券金融工程",
+   "id": "P04",
+   "title": "Published Return Predictors from Machine Learning to Large Language Models (v2)",
+   "series": "",
+   "institution": "New York University",
    "authors": [
-    "郑琳琳",
-    "祝晨宇"
+    "Shuchen Meng",
+    "Xupeng Chen"
    ],
-   "date": "2026-12-01",
-   "type": "卖方研报（月度跟踪）",
-   "factor_note": "GAN_GRU 因子（GAN 量价时序特征 + GRU 编码）：全 A 范围 IC 均值 0.1094（2019-02 至 2026-11，月频），多头组合年化超额 20.62%；最新一期 IC 0.0705、近一年 IC 均值 0.0862；行业层面 IC 领先为国防军工 0.2959、计算机 0.2744。",
-   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849455026967/index.phtml",
-   "pages": 2,
-   "sha256": "054363dde4c1b32d",
-   "size": 349649,
+   "date": "2026-12-07",
+   "type": "学术论文（preprint）",
+   "factor_note": "210 个美股预测因子发表后收益衰减，汇总衰减 47%；未发现 ML/LLM 普及导致衰减显著加速的稳健证据（LLM 时期仅覆盖 2023–2024，统计功效有限）。因子衰减/发表效应。",
+   "url": "https://arxiv.org/pdf/2605.23905",
+   "pages": 30,
+   "sha256": "9a71bd104f2db543",
+   "size": 619232,
    "n_tables": 0,
    "n_ic_tables": 0,
    "n_icir_tables": 0,
    "factor_rows": 0,
    "ic_tables": [],
-   "file": "券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf",
    "meets_standard": false,
-   "std_state": "prose",
+   "std_state": "academic",
    "credibility": {
-    "score": 75.0,
+    "score": 89.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 8.0,
-     "reputation": 7.0,
-     "reproducibilty": 7.5,
-     "transparency": 8.0,
-     "influence": 6.5
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 #58",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf"
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf",
+   "file_published": "pdf/Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf"
   },
   {
-   "id": "P09",
-   "title": "Generalized Principal Component Analysis for Large-dimensional Matrix Factor Model",
-   "series": "DOI 10.1016/j.jeconom.2026.106359",
-   "institution": "山东大学金融研究院 / 中国科学院大学",
+   "id": "HT-基本面选股5-20170405",
+   "title": "基本面选股5：华泰价值选股之高股息港股模型",
+   "series": "基本面选股5",
+   "institution": "华泰证券金融工程",
    "authors": [
-    "Yong He",
-    "Yujie Hou",
-    "Haixia Liu",
-    "Yalin Wang"
+    "林晓明",
+    "王湘"
    ],
-   "date": "2026-12-03",
-   "type": "学术论文（期刊 Journal of Econometrics）",
-   "factor_note": "为大维矩阵因子模型提出考虑异方差性的广义 PCA（基于伪似然函数），在金融组合数据集上做实证。矩阵因子模型降维方法论（期刊付费）。",
-   "url": "https://doi.org/10.1016/j.jeconom.2026.106359",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
+   "date": "2017-04-05",
+   "type": "卖方深度研报",
+   "file": "【华泰金工】基本面选股5：华泰价值选股之高股息港股模型20170405.pdf",
+   "pages": 23,
+   "sha256": "adcc6691579fd92d",
+   "size": 1184101,
+   "summary": "华泰价值选股之高股息港股模型 linxiaoming@htsc.com 高股息率选股模型港股通实证研究 xiangwang@htsc.com 由于港股与A股市场的流动性差异，港股存在日成交额接近零的个股，实 际投资中需要规避这些股票。通过相关性测试，港股通股票成交额与市值 相关性达到 0.85，所以我们在选股模型中剔除了每个月日均成交额小于 500万股票，以减少港股策略实际交易的冲击成本。 1《华泰单因子测试之波动率类因子》2017.03 股息率与payout因子简介 2《五因子模型A股实证研究》2017.03 我们按照行业中性对股息率因子分层测试，年化收益率分别为 10.19%、 3《市场周",
+   "n_tables": 2,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "n_test_tables": 1,
+   "table_source": "text",
+   "ic_text_lines": 3,
+   "degraded": false,
+   "images": 24,
+   "image_pages": 23,
+   "ic_tables": [],
+   "transparency_hits": {
+    "因子公式": 0,
+    "样本期": 1,
+    "交易成本": 0,
+    "中性化": 1
+   },
+   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 89.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/华泰金工_基本面选股5-华泰价值选股之高股息港股模型20170405.pdf"
+  },
+  {
+   "id": "HT-人工智能34-人工智能34",
+   "title": "人工智能34：再探AlphaNet：结构和特征优化",
+   "series": "人工智能34",
+   "institution": "华泰证券金融工程",
+   "authors": [],
+   "date": "",
+   "type": "卖方深度研报",
+   "file": "【华泰金工】人工智能34：再探AlphaNet：结构和特征优化.pdf",
+   "pages": 25,
+   "sha256": "9e3b30ba526788f4",
+   "size": 2356208,
+   "summary": "再探 AlphaNet：结构和特征优化 林晓明 SAC No. S0570516010001 0755-82080134 华泰人工智能系列之三十四 linxiaoming@htsc.com 陈烨 SAC No. S0570518080004 本文从网络结构和特征优化的角度改进AlphaNet，回测表现更好 华泰金工前期报告《AlphaNet：因子挖掘神经网络》(2020.6.14)提出了 AlphaNet-v1 模型，能以端到端的方式有效提取股票原始量价数据中的因 chenye@htsc.com 李子钰 SAC No. S0570519110003 子。然而 AlphaNet-v1 在 201",
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "n_test_tables": 0,
+   "table_source": "image",
+   "ic_text_lines": 8,
+   "degraded": true,
+   "images": 33,
+   "image_pages": 25,
+   "ic_tables": [],
+   "transparency_hits": {
+    "因子公式": 0,
+    "样本期": 1,
+    "交易成本": 0,
+    "中性化": 1
+   },
+   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
+   "meets_standard": false,
+   "std_state": "image",
+   "credibility": {
+    "score": 89.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/华泰金工_人工智能34-再探AlphaNet-结构和特征优化.pdf"
+  },
+  {
+   "id": "HT-因子周期1-20180605",
+   "title": "因子周期1：因子收益率的周期性研究初探",
+   "series": "因子周期1",
+   "institution": "华泰证券金融工程",
+   "authors": [
+    "林晓明"
+   ],
+   "date": "2018-06-05",
+   "type": "卖方深度研报",
+   "file": "【华泰金工】因子周期1：因子收益率的周期性研究初探20180605.pdf",
+   "pages": 25,
+   "sha256": "068f4a8a94a8a7a8",
+   "size": 2680891,
+   "summary": "因子收益率的周期性研究初探 linxiaoming@htsc.com 华泰因子周期研究系列之一 刘志成 010-56793923 去趋势后的因子累积收益率呈现出一定的周期性。将因子去趋势后的累积 收益率对华泰周期模型中的三个系统性周期进行回归，从回归的拟合优度 上看，系统性周期能够解释部分因子的表现。且大部分因子对朱格拉周期 和库兹涅茨周期的回归系数是显著的。因子对三个系统性周期的回归系数 1《金工: 指数增强方法汇总及实例》2018.05 显示了受宏观周期的影响方向，这为因子择时提供了一种思路。因子择时 2《金工: 周期理论与机器学习资产收益预 也可以在华泰周期模型框架下进行探索。 测》20",
+   "n_tables": 5,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "n_test_tables": 2,
+   "table_source": "text",
+   "ic_text_lines": 1,
+   "degraded": false,
+   "images": 39,
+   "image_pages": 25,
+   "ic_tables": [],
+   "transparency_hits": {
+    "因子公式": 0,
+    "样本期": 0,
+    "交易成本": 0,
+    "中性化": 0
+   },
+   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 2 个",
+   "meets_standard": false,
+   "std_state": "test",
+   "credibility": {
+    "score": 89.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/华泰金工_因子周期1-因子收益率的周期性研究初探20180605.pdf"
+  },
+  {
+   "id": "HT-基本面选股7-20170520",
+   "title": "基本面选股7：华泰价值选股之低市收率A股模型II",
+   "series": "基本面选股7",
+   "institution": "华泰证券金融工程",
+   "authors": [
+    "林晓明",
+    "王湘"
+   ],
+   "date": "2017-05-20",
+   "type": "卖方深度研报",
+   "file": "【华泰金工】基本面选股7：华泰价值选股之低市收率A股模型II20170520.pdf",
+   "pages": 24,
+   "sha256": "81a982d49551a9d3",
+   "size": 1344335,
+   "summary": "华泰价值选股之低市收率 A 股模型Ⅱ linxiaoming@htsc.com 华泰“强强联合”低市收率选股模型 xiangwang@htsc.com 本报告借鉴美国著名投资人小费雪的投资思路，结合A股的市场状况，推 出了适用于 A 股的低市收率选股模型。小费雪选股的基本思路是：1）选 择低市收率的公司；2）从低市收率股票中剔除不良公司，甄别出“超级公 司”。 1《金融经济系统周期的确定》2017.05 静态市收率 2《华泰风险收益一致性择时模型》2017.05 通过在任意一个时间截面上对比一个行业里不同股票的静态市收率，我们 3《华泰价值选股之低市收率港股模型》 可以找出价值相对被低估的股票",
+   "n_tables": 7,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "n_test_tables": 6,
+   "table_source": "text",
+   "ic_text_lines": 5,
+   "degraded": false,
+   "images": 25,
+   "image_pages": 24,
+   "ic_tables": [],
+   "transparency_hits": {
+    "因子公式": 0,
+    "样本期": 0,
+    "交易成本": 0,
+    "中性化": 0
+   },
+   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 6 个",
+   "meets_standard": true,
+   "std_state": "test",
+   "credibility": {
+    "score": 89.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/华泰金工_基本面选股7-华泰价值选股之低市收率A股模型II20170520.pdf"
+  },
+  {
+   "id": "P01",
+   "title": "Structural Attention and Sentiment",
+   "series": "",
+   "institution": "清华大学经济管理学院",
+   "authors": [
+    "Minyi Hu",
+    "Yan Liu",
+    "Zheyuan Yang",
+    "Wu Zhu"
+   ],
+   "date": "2026-12-06",
+   "type": "学术论文（preprint）",
+   "factor_note": "把投资者注意力/情绪分解为「特征可解释部分 + 残差部分」；415 个公司特征解释近半注意力变异、不到 1/10 的情绪变异。特征解释情绪在股吧负向、雪球正向预测收益，残差情绪两平台均正向预测。A股情绪因子构造的直接启示。",
+   "url": "https://arxiv.org/pdf/2612.09376",
+   "pages": 79,
+   "sha256": "2ef65035631f10ef",
+   "size": 8743965,
    "n_tables": 0,
    "n_ic_tables": 0,
    "n_icir_tables": 0,
    "factor_rows": 0,
    "ic_tables": [],
    "meets_standard": false,
-   "std_state": "meta",
+   "std_state": "academic",
    "credibility": {
-    "score": 74.5,
+    "score": 82.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 7.5,
-     "reputation": 7.5,
-     "reproducibilty": 7.0,
-     "transparency": 8.5,
-     "influence": 6.5
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 10.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 #14",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Structural_Attention_and_Sentiment.pdf",
+   "file_published": "pdf/Structural_Attention_and_Sentiment.pdf"
+  },
+  {
+   "id": "P06",
+   "title": "Interpretable Systematic Risk around the Clock (v2)",
+   "series": "",
+   "institution": "香港中文大学商学院金融系",
+   "authors": [
+    "Songrun He"
+   ],
+   "date": "2026-12-08",
+   "type": "学术论文（preprint）",
+   "factor_note": "结合高频市场数据与 LLM 分类的新闻叙事做全天候系统性跳跃风险分析；宏观新闻驱动的跳跃风险溢价最大且持续，构建年度再平衡的实时 Fama-MacBeth 因子模拟组合，样本外 Sharpe 高且相对标准因子模型有显著 Alpha。",
+   "url": "https://arxiv.org/pdf/2604.13458",
+   "pages": 78,
+   "sha256": "3045d5cace87b585",
+   "size": 4260440,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 82.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 10.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 #18",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf",
+   "file_published": "pdf/Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf"
+  },
+  {
+   "id": "EXT-06",
+   "title": "A Five-Factor Asset Pricing Model",
+   "institution": "Journal of Financial Economics",
+   "authors": [
+    "Eugene F. Fama",
+    "Kenneth R. French"
+   ],
+   "date": "2015",
+   "type": "学术论文（顶刊）",
+   "file": "[6]FamaFrench2015-FiveFactor.pdf",
+   "url": "https://tevgeniou.github.io/EquityRiskFactors/bibliography/FiveFactor.pdf",
+   "factor_note": "市场/规模/价值/盈利/投资五因子；给出因子构造与溢价估计，无 IC/ICIR 口径",
+   "overrides": {
+    "institution": 10.0,
+    "reputation": 10.0,
+    "reproducibilty": 7.0,
+    "transparency": 9.0,
+    "influence": 10.0
+   },
+   "pages": 22,
+   "sha256": "5712e97e9d458b80",
+   "ic_tables": [],
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "size": 723705,
+   "summary": "JournalofFinancialEconomics116(2015)1–22 ContentslistsavailableatScienceDirect Journal of Financial Economics journal homepage: www.elsevier.com/locate/jfec A five-factor asset pricing model$ Eugene F. Famaa, Kenneth R. Frenchb,n aBoothSchoolofBusiness,UniversityofChicago,USA bTuckSchoolofBusiness,D",
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 82.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 10.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "金融学顶刊（JFE）——等同 QS 第一档口径",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "file_published": "pdf/[6]FamaFrench2015-FiveFactor.pdf"
+  },
+  {
+   "id": "EXT-09",
+   "title": "选股因子系列研究（九十八）",
+   "institution": "海通证券金工",
+   "authors": [
+    "海通证券金融工程团队"
+   ],
+   "date": "2024-07-10",
+   "type": "卖方深度研报",
+   "file": "[9]海通证券-选股因子系列98.pdf",
+   "url": "https://www.htsec.com/jfimg/colimg/upload/20240710/1720588848500078657.pdf",
+   "factor_note": "选股因子系列，含因子 IC/ICIR 与分层测试结果",
+   "overrides": {
+    "institution": 9.0,
+    "reputation": 7.5,
+    "reproducibilty": 7.0,
+    "influence": 6.5
+   },
+   "pages": 18,
+   "sha256": "be23762304c1a582",
+   "ic_tables": [],
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "size": 2441716,
+   "summary": "海通证券版权所有发送给海通报告-接受和监控.报告指定发 送人1:research@haitong.com p1 [Table_MainInfo] 金融工程专题报告 2024年07月03日 [Table_Title] 选股因子系列研究（九十八）——不同市场 [《Ta基b于le逐_R笔e成p交or数tI据nf跟o]踪 小微盘股的订 环境下的因子表现与配臵分析 单流向》2024.06.10 [Table_Summary] 2024.06.12 投资要点： 图神经网络融合量价信息与基本面信息》 截至4月底，2024年ROE因子月均IC高达9.4%，月胜率100%，与前3年月均 IC不足2%的表现形成强",
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 81.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.5,
+     "rank": 9.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "第一梯队",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/[9]海通证券-选股因子系列98.pdf"
+  },
+  {
+   "id": "P05",
+   "title": "Lookahead Bias in Large Language Models: Measurement and Mitigation",
+   "series": "",
+   "institution": "UC San Diego / CUHK / Washington University in St. Louis",
+   "authors": [
+    "Joseph Engelberg",
+    "Songrun He",
+    "Linying Lv",
+    "Asaf Manela",
+    "William Mullins",
+    "Luka Vulicevic",
+    "Jimmy Wu"
+   ],
+   "date": "2026-12-03",
+   "type": "学术论文（preprint）",
+   "factor_note": "LLM 前瞻偏差的度量与消除：匿名化输入（entity neutering）与时间一致性训练两类策略，以新闻预测股票收益为例给出工具选择指南。因子回测方法论相关。",
+   "url": "https://arxiv.org/pdf/2612.05165",
+   "pages": 33,
+   "sha256": "a5b26b8d26227ef4",
+   "size": 215369,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 80.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "UCSD #62 / CUHK #18",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf",
+   "file_published": "pdf/Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf"
   },
   {
    "id": "HT-人工智能23-人工智能23",
@@ -18626,16 +18703,28 @@
    "meets_standard": true,
    "std_state": "test",
    "credibility": {
-    "score": 74.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": true,
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
     "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 5.5,
-     "influence": 7.0
-    }
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_人工智能23-再探基于遗传规划的选股因子挖掘.pdf"
   },
@@ -18676,17 +18765,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 74.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_因子周期3-市值因子收益与经济结构的关系20190325.pdf"
   },
@@ -18726,67 +18826,30 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 74.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_行业轮动5-估值因子在行业配置中的应用20181129.pdf"
-  },
-  {
-   "id": "HT-人工智能34-人工智能34",
-   "title": "人工智能34：再探AlphaNet：结构和特征优化",
-   "series": "人工智能34",
-   "institution": "华泰证券金融工程",
-   "authors": [],
-   "date": "",
-   "type": "卖方深度研报",
-   "file": "【华泰金工】人工智能34：再探AlphaNet：结构和特征优化.pdf",
-   "pages": 25,
-   "sha256": "9e3b30ba526788f4",
-   "size": 2356208,
-   "summary": "再探 AlphaNet：结构和特征优化 林晓明 SAC No. S0570516010001 0755-82080134 华泰人工智能系列之三十四 linxiaoming@htsc.com 陈烨 SAC No. S0570518080004 本文从网络结构和特征优化的角度改进AlphaNet，回测表现更好 华泰金工前期报告《AlphaNet：因子挖掘神经网络》(2020.6.14)提出了 AlphaNet-v1 模型，能以端到端的方式有效提取股票原始量价数据中的因 chenye@htsc.com 李子钰 SAC No. S0570519110003 子。然而 AlphaNet-v1 在 201",
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "n_test_tables": 0,
-   "table_source": "image",
-   "ic_text_lines": 8,
-   "degraded": true,
-   "images": 33,
-   "image_pages": 25,
-   "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
-   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
-   "meets_standard": false,
-   "std_state": "image",
-   "credibility": {
-    "score": 72.5,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 7.0,
-     "influence": 7.0
-    },
-    "note": "解析降级：文本层含 IC 数值但表格未结构化，数值需人工核对原文（原文已入库）"
-   },
-   "file_published": "pdf/华泰金工_人工智能34-再探AlphaNet-结构和特征优化.pdf"
   },
   {
    "id": "HT-基本面选股1-20160626",
@@ -18824,118 +18887,30 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 72.5,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 7.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_基本面选股1-华泰基本面选股之高股息率模型20160626.pdf"
-  },
-  {
-   "id": "HT-GEN-20170313",
-   "title": "五因子模型A股实证研究",
-   "series": "",
-   "institution": "华泰证券金融工程",
-   "authors": [
-    "林晓明"
-   ],
-   "date": "2017-03-13",
-   "type": "卖方深度研报",
-   "file": "【华泰金工】五因子模型A股实证研究20170313.pdf",
-   "pages": 22,
-   "sha256": "ec5c0bc433a73631",
-   "size": 1336929,
-   "summary": "五因子模型 A 股实证研究 linxiaoming@htsc.com Fama-French 五因子模型实证 陈烨 010-56793927 Fama-French 五因子模型是针对 CAPM 未解释的超额收益而提出的新解 释模型，是在著名的Fama-French三因子模型基础上的改进。CAPM模型 认为市场因子是影响股票资产收益的唯一共同因子，而 Fama 和 French 则提出美股市场存在五个有效因子——市场因子、规模因子、估值（BP） 1《市场周期的量化分解》2017.03 因子、盈利因子以及投资因子，它们共同影响股票资产收益。 2《周期研究对大类资产的预测观点》2017.02 3《A",
-   "n_tables": 12,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "n_test_tables": 9,
-   "table_source": "text",
-   "ic_text_lines": 0,
-   "degraded": false,
-   "images": 26,
-   "image_pages": 22,
-   "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
-   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 9 个",
-   "meets_standard": true,
-   "std_state": "test",
-   "credibility": {
-    "score": 72.0,
-    "grade": "B",
-    "meets_standard": true,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
-   },
-   "file_published": "pdf/华泰金工_五因子模型A股实证研究20170313.pdf"
-  },
-  {
-   "id": "HT-因子周期1-20180605",
-   "title": "因子周期1：因子收益率的周期性研究初探",
-   "series": "因子周期1",
-   "institution": "华泰证券金融工程",
-   "authors": [
-    "林晓明"
-   ],
-   "date": "2018-06-05",
-   "type": "卖方深度研报",
-   "file": "【华泰金工】因子周期1：因子收益率的周期性研究初探20180605.pdf",
-   "pages": 25,
-   "sha256": "068f4a8a94a8a7a8",
-   "size": 2680891,
-   "summary": "因子收益率的周期性研究初探 linxiaoming@htsc.com 华泰因子周期研究系列之一 刘志成 010-56793923 去趋势后的因子累积收益率呈现出一定的周期性。将因子去趋势后的累积 收益率对华泰周期模型中的三个系统性周期进行回归，从回归的拟合优度 上看，系统性周期能够解释部分因子的表现。且大部分因子对朱格拉周期 和库兹涅茨周期的回归系数是显著的。因子对三个系统性周期的回归系数 1《金工: 指数增强方法汇总及实例》2018.05 显示了受宏观周期的影响方向，这为因子择时提供了一种思路。因子择时 2《金工: 周期理论与机器学习资产收益预 也可以在华泰周期模型框架下进行探索。 测》20",
-   "n_tables": 5,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "n_test_tables": 2,
-   "table_source": "text",
-   "ic_text_lines": 1,
-   "degraded": false,
-   "images": 39,
-   "image_pages": 25,
-   "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
-   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 2 个",
-   "meets_standard": false,
-   "std_state": "test",
-   "credibility": {
-    "score": 72.0,
-    "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 4.0,
-     "influence": 7.0
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "file_published": "pdf/华泰金工_因子周期1-因子收益率的周期性研究初探20180605.pdf"
   },
   {
    "id": "HT-基本面选股4-20170209",
@@ -18974,69 +18949,30 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 72.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_基本面选股4-华泰价值选股系列之FFScore模型20170209.pdf"
-  },
-  {
-   "id": "HT-基本面选股7-20170520",
-   "title": "基本面选股7：华泰价值选股之低市收率A股模型II",
-   "series": "基本面选股7",
-   "institution": "华泰证券金融工程",
-   "authors": [
-    "林晓明",
-    "王湘"
-   ],
-   "date": "2017-05-20",
-   "type": "卖方深度研报",
-   "file": "【华泰金工】基本面选股7：华泰价值选股之低市收率A股模型II20170520.pdf",
-   "pages": 24,
-   "sha256": "81a982d49551a9d3",
-   "size": 1344335,
-   "summary": "华泰价值选股之低市收率 A 股模型Ⅱ linxiaoming@htsc.com 华泰“强强联合”低市收率选股模型 xiangwang@htsc.com 本报告借鉴美国著名投资人小费雪的投资思路，结合A股的市场状况，推 出了适用于 A 股的低市收率选股模型。小费雪选股的基本思路是：1）选 择低市收率的公司；2）从低市收率股票中剔除不良公司，甄别出“超级公 司”。 1《金融经济系统周期的确定》2017.05 静态市收率 2《华泰风险收益一致性择时模型》2017.05 通过在任意一个时间截面上对比一个行业里不同股票的静态市收率，我们 3《华泰价值选股之低市收率港股模型》 可以找出价值相对被低估的股票",
-   "n_tables": 7,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "n_test_tables": 6,
-   "table_source": "text",
-   "ic_text_lines": 5,
-   "degraded": false,
-   "images": 25,
-   "image_pages": 24,
-   "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
-   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 6 个",
-   "meets_standard": true,
-   "std_state": "test",
-   "credibility": {
-    "score": 72.0,
-    "grade": "B",
-    "meets_standard": true,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 6.0,
-     "transparency": 4.0,
-     "influence": 7.0
-    }
-   },
-   "file_published": "pdf/华泰金工_基本面选股7-华泰价值选股之低市收率A股模型II20170520.pdf"
   },
   {
    "id": "HT-人工智能39-人工智能39",
@@ -19072,17 +19008,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 70.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_人工智能39-周频量价选股模型的组合优化实证.pdf"
   },
@@ -19122,17 +19069,28 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 70.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_多因子2-华泰单因子测试之估值类因子20160929.pdf"
   },
@@ -19172,17 +19130,28 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 70.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_多因子3-华泰单因子测试之成长类因子20161031.pdf"
   },
@@ -19223,17 +19192,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 70.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_桑土之防-结构化多因子风险模型.pdf"
   },
@@ -19273,17 +19253,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 70.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 5.5,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_行业轮动4-动量增强因子在行业配置中的应用20181023.pdf"
   },
@@ -19323,17 +19314,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 68.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_人工智能43-因子观点融入机器学习.pdf"
   },
@@ -19374,17 +19376,28 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 68.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_因子周期2-周期视角下的因子投资时钟20181011.pdf"
   },
@@ -19424,17 +19437,28 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 68.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_基本面选股2-华泰基本面选股之低市收率模型20160708.pdf"
   },
@@ -19475,17 +19499,28 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 68.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_基本面选股3-华泰价值选股系列之相对市盈率20161206.pdf"
   },
@@ -19526,59 +19561,88 @@
    "meets_standard": false,
    "std_state": "image",
    "credibility": {
-    "score": 68.0,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 9.0,
-     "reputation": 8.0,
-     "reproducibilty": 4.0,
-     "transparency": 4.0,
-     "influence": 7.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "测试表以图片形式嵌入 PDF，未提取到 IC/ICIR 数值：需人工核对原文（原文已入库）"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/华泰金工_基本面选股9-华泰价值选股之相对市盈率港股模型20170719.pdf"
   },
   {
-   "id": "R04",
-   "title": "深度学习因子周报：Score_v5 因子今年相对中证全指超额 45.05%（同系列最近公开一期）",
-   "series": "深度学习因子周报",
-   "institution": "华源证券金融工程",
+   "id": "EXT-07",
+   "title": "Digesting Anomalies: An Investment Approach",
+   "institution": "NBER Working Paper",
    "authors": [
-    "杨怡玲",
-    "陶文启"
+    "Kewei Hou",
+    "Chen Xue",
+    "Lu Zhang"
    ],
-   "date": "2026-10-13",
-   "type": "卖方研报（每周跟踪）",
-   "factor_note": "Score_v5/v4/v3fast/v2/v1 系列深度学习因子分指数超额：中证全指 score_v5 今年以来 45.05%、沪深300 score_v1 44.80%、中证500 score_v4 41.82%、中证1000 score_v4 34.06%；指增组合今年以来 11.48%/18.29%/16.83%。注：日报引用的是 2026-12-06 一期（中证全指 51.58%），新浪公开页仅到本期的 10-13 版，此处存档该版并标注差异。",
-   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/845220182638/index.phtml",
-   "pages": 2,
-   "sha256": "24f574b9b8121f9f",
-   "size": 247171,
+   "date": "2015",
+   "type": "学术论文（NBER / RFS 正式版）",
+   "file": "[7]HouXueZhang-NBERw18435.pdf",
+   "url": "https://www.nber.org/system/files/working_papers/w18435/w18435.pdf",
+   "factor_note": "q-factor 模型（市场/规模/投资/盈利）；对 80+ 异象做系统复核（原文 PDF 为 RFS 2015 正式版）",
+   "overrides": {
+    "institution": 9.5,
+    "reputation": 9.5,
+    "reproducibilty": 7.5,
+    "transparency": 9.0,
+    "influence": 9.5
+   },
+   "pages": 56,
+   "sha256": "b366b3cccbb4a85d",
+   "ic_tables": [],
    "n_tables": 0,
    "n_ic_tables": 0,
    "n_icir_tables": 0,
    "factor_rows": 0,
-   "ic_tables": [],
-   "file": "券商研报_华源证券_深度学习因子周报_Score_v5_20261013.pdf",
+   "size": 606635,
+   "summary": "Digesting Anomalies: An Investment Approach KeweiHou TheOhioStateUniversityandChinaAcademyofFinancialResearch ChenXue UniversityofCincinnati LuZhang TheOhioStateUniversityandNationalBureauofEconomicResearch Anempiricalq-factormodelconsistingofthemarketfactor,asizefactor,aninvestment factor, and a pr",
    "meets_standard": false,
-   "std_state": "none",
+   "std_state": "academic",
    "credibility": {
-    "score": 67.2,
+    "score": 80.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 7.5,
-     "reputation": 6.5,
-     "reproducibilty": 6.0,
-     "transparency": 7.0,
-     "influence": 6.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "NBER 工作论文（顶刊序列）",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_华源证券_深度学习因子周报_Score_v5_20261013.pdf"
+   "file_published": "pdf/[7]HouXueZhang-NBERw18435.pdf"
   },
   {
    "id": "EXT-05",
@@ -19610,38 +19674,47 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 65.8,
+    "score": 79.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 8.5,
-     "reputation": 6.5,
-     "reproducibilty": 4.5,
-     "transparency": 6.0,
-     "influence": 6.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.5,
+     "rank": 8.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "第一梯队",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/[5]申万宏源-中美股市风格共振.pdf"
   },
   {
-   "id": "P02",
-   "title": "The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold",
+   "id": "P03",
+   "title": "The Construction Premium",
    "series": "",
-   "institution": "Singapore Management University",
+   "institution": "Humboldt-Universität zu Berlin / University of Copenhagen",
    "authors": [
-    "Peng Liu",
-    "Mengyu Wang",
-    "Youyou Xu",
-    "Hong Zhang"
+    "Christoph Scheuch",
+    "Stefan Voigt"
    ],
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "type": "学术论文（preprint）",
-   "factor_note": "基于 Kolmogorov-Arnold 表示定理的两层 KAPM：内层把公司特征聚合成合成因子、外层映射期望收益，KAN 估计出 8 个合成因子；贝叶斯分析支持 3 因子简约模型即可解释横截面收益。因子降维方法论。",
-   "url": "https://arxiv.org/pdf/2611.41373",
-   "pages": 63,
-   "sha256": "dee3371b86f7e936",
-   "size": 2014174,
+   "factor_note": "同一特征的因子因构造方式不同产生不同 Alpha：170 个 characteristics × 23,040 组构造规格，贝叶斯层级模型分离「特征 Alpha」与「构造溢价」。样本外构造溢价最高的因子 CAPM Alpha 比最低的高 3.5%/年（Sharpe 1.56），且溢价集中在微盘与高频，交易成本可吸收大部分。",
+   "url": "https://arxiv.org/pdf/2612.01559",
+   "pages": 49,
+   "sha256": "503b8a1f7db46e94",
+   "size": 1079735,
    "n_tables": 0,
    "n_ic_tables": 0,
    "n_icir_tables": 0,
@@ -19650,21 +19723,84 @@
    "meets_standard": false,
    "std_state": "academic",
    "credibility": {
-    "score": 65.5,
+    "score": 78.0,
     "grade": "B",
-    "meets_standard": false,
-    "components": {
-     "institution": 6.0,
-     "reputation": 7.0,
-     "reproducibilty": 6.0,
-     "transparency": 8.0,
-     "influence": 6.0
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "Copenhagen #90 / Humboldt #140",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
    "source_digest": "2026-12-09-高校论文",
-   "file": "The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf",
-   "file_published": "pdf/The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf"
+   "file": "The_Construction_Premium.pdf",
+   "file_published": "pdf/The_Construction_Premium.pdf"
+  },
+  {
+   "id": "P13",
+   "title": "Avoid the Winners? Momentum and Reversal Among Single-Market Equity ETFs",
+   "series": "",
+   "institution": "Boston University",
+   "authors": [
+    "Vitaly Veksler",
+    "Saiteja Puppala",
+    "Eugene Pinsky"
+   ],
+   "date": "2026-12-04",
+   "type": "学术论文（期刊 IJFS，开放获取）",
+   "factor_note": "单一市场股票 ETF 之间的动量与反转效应。动量/反转因子在 ETF 层的可实现性检验。",
+   "url": "https://www.mdpi.com/2227-7072/14/12/345/pdf",
+   "pages": 60,
+   "sha256": "7adea72cbe20bb81",
+   "size": 7533681,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 78.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 9.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 ~#90–100",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf",
+   "file_published": "pdf/Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf"
   },
   {
    "id": "P07",
@@ -19690,21 +19826,93 @@
    "meets_standard": false,
    "std_state": "academic",
    "credibility": {
-    "score": 64.2,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 6.0,
-     "reputation": 6.0,
-     "reproducibilty": 7.0,
-     "transparency": 7.5,
-     "influence": 6.0
+    "score": 75.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 8.5,
+     "rank": 6.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 #364",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "VolSDEFactor_Learning_Symbolic_Factors_for_Stochastic_Volati.pdf",
    "file_published": "pdf/VolSDEFactor_Learning_Symbolic_Factors_for_Stochastic_Volati.pdf"
+  },
+  {
+   "id": "HT-GEN-20170313",
+   "title": "五因子模型A股实证研究",
+   "series": "",
+   "institution": "华泰证券金融工程",
+   "authors": [
+    "林晓明"
+   ],
+   "date": "2017-03-13",
+   "type": "卖方深度研报",
+   "file": "【华泰金工】五因子模型A股实证研究20170313.pdf",
+   "pages": 22,
+   "sha256": "ec5c0bc433a73631",
+   "size": 1336929,
+   "summary": "五因子模型 A 股实证研究 linxiaoming@htsc.com Fama-French 五因子模型实证 陈烨 010-56793927 Fama-French 五因子模型是针对 CAPM 未解释的超额收益而提出的新解 释模型，是在著名的Fama-French三因子模型基础上的改进。CAPM模型 认为市场因子是影响股票资产收益的唯一共同因子，而 Fama 和 French 则提出美股市场存在五个有效因子——市场因子、规模因子、估值（BP） 1《市场周期的量化分解》2017.03 因子、盈利因子以及投资因子，它们共同影响股票资产收益。 2《周期研究对大类资产的预测观点》2017.02 3《A",
+   "n_tables": 12,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "n_test_tables": 9,
+   "table_source": "text",
+   "ic_text_lines": 0,
+   "degraded": false,
+   "images": 26,
+   "image_pages": 22,
+   "ic_tables": [],
+   "transparency_hits": {
+    "因子公式": 0,
+    "样本期": 0,
+    "交易成本": 0,
+    "中性化": 0
+   },
+   "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 9 个",
+   "meets_standard": true,
+   "std_state": "test",
+   "credibility": {
+    "score": 74.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 6.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": true,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "file_published": "pdf/华泰金工_五因子模型A股实证研究20170313.pdf"
   },
   {
    "id": "EXT-08",
@@ -19736,179 +19944,30 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 62.5,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 8.0,
-     "reputation": 6.0,
-     "reproducibilty": 4.5,
-     "transparency": 6.0,
-     "influence": 5.5
+    "score": 72.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 7.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "前 11–30 名口径",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "file_published": "pdf/[8]东方证券-高波动风格强势.pdf"
-  },
-  {
-   "id": "EXT-03",
-   "title": "金融工程深度：多因子量化投资框架梳理",
-   "institution": "浙商证券金工",
-   "authors": [
-    "浙商证券金融工程团队"
-   ],
-   "date": "2021",
-   "type": "卖方深度研报",
-   "file": null,
-   "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=761938949187",
-   "factor_note": "多因子框架综述；IC/ICIR 仅作方法示例，无逐因子测试表",
-   "overrides": {
-    "institution": 7.5,
-    "reputation": 6.0,
-    "reproducibilty": 4.0,
-    "influence": 5.0
-   },
-   "pages": 0,
-   "sha256": "",
-   "ic_tables": [],
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "meets_standard": false,
-   "std_state": "none",
-   "credibility": {
-    "score": 59.5,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 7.5,
-     "reputation": 6.0,
-     "reproducibilty": 4.0,
-     "transparency": 6.0,
-     "influence": 5.0
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   }
-  },
-  {
-   "id": "P12",
-   "title": "Aggregate Net Share Issuance and Stock Market Returns: A Time-Series Analysis",
-   "series": "DOI 10.1111/fire.70094",
-   "institution": "Central Connecticut State University / University of Hartford / University of Idaho",
-   "authors": [
-    "Eddie Y. Chen",
-    "Linda H. Chen",
-    "George J. Jiang",
-    "Vicky L. Luo"
-   ],
-   "date": "2026-12-03",
-   "type": "学术论文（期刊 Financial Review）",
-   "factor_note": "总量层面净股票发行（NSI）是未来股市收益的强预测因子，样本内外均显著；预测能力仅在低投资者情绪期间显著，主要由权益发行驱动。时序收益预测因子（期刊付费）。",
-   "url": "https://doi.org/10.1111/fire.70094",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "meta",
-   "credibility": {
-    "score": 58.2,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 4.0,
-     "reputation": 6.0,
-     "reproducibilty": 7.0,
-     "transparency": 7.5,
-     "influence": 6.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-券商研报"
-  },
-  {
-   "id": "P16",
-   "title": "Two Idiosyncratic Volatility Puzzles",
-   "series": "SSRN 7731819",
-   "institution": "Baylor University, Hankamer School of Business",
-   "authors": [
-    "Andrew L. Detzel"
-   ],
-   "date": "2026-11-30",
-   "type": "工作论文（SSRN）",
-   "factor_note": "把已实现特质波动率分解为样本外可预测分量（expected IVOL）与暂时分量：expected IVOL 作为套利风险指标在过度定价股票中强烈负向、低估股票中正向预测收益，高情绪期后最强、可持续两年；暂时分量在所有错误定价分组中均负向预测收益。为 IVOL 因子分解提供框架。SSRN 原文需登录。",
-   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7731819",
-   "pages": 0,
-   "sha256": "",
-   "size": 0,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "meta",
-   "credibility": {
-    "score": 57.2,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 4.0,
-     "reputation": 6.0,
-     "reproducibilty": 6.5,
-     "transparency": 7.5,
-     "influence": 6.0
-    },
-    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
-   },
-   "source_digest": "2026-12-09-券商研报"
-  },
-  {
-   "id": "P10",
-   "title": "Learning Tilt Intensity and Direction in End-to-End Portfolio Optimization (GovE2E)",
-   "series": "",
-   "institution": "浙江理工大学 / 西交利物浦大学",
-   "authors": [
-    "Huijia Wang",
-    "Angelos Stefanidis",
-    "Zhengyong Jiang",
-    "Jionglong Su"
-   ],
-   "date": "2026-12-08",
-   "type": "学术论文（preprint）",
-   "factor_note": "GovE2E 双空间治理框架做端到端组合优化：方向门与分配残差调节个股倾斜，误差预算约束信号预测误差、惩罚项约束风格暴露与主动风险。在 CSI 300 与 S&P 500 上样本外 Sharpe 显著高于等权基准。",
-   "url": "https://arxiv.org/pdf/2612.12578",
-   "pages": 50,
-   "sha256": "e15353e23c385807",
-   "size": 745986,
-   "n_tables": 0,
-   "n_ic_tables": 0,
-   "n_icir_tables": 0,
-   "factor_rows": 0,
-   "ic_tables": [],
-   "meets_standard": false,
-   "std_state": "academic",
-   "credibility": {
-    "score": 54.8,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 4.5,
-     "reputation": 5.5,
-     "reproducibilty": 6.0,
-     "transparency": 7.0,
-     "influence": 5.0
-    },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
-   },
-   "source_digest": "2026-12-09-高校论文",
-   "file": "Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf",
-   "file_published": "pdf/Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf"
   },
   {
    "id": "EXT-02",
@@ -19940,40 +19999,150 @@
    "meets_standard": false,
    "std_state": "academic",
    "credibility": {
-    "score": 53.5,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 6.0,
-     "reputation": 5.0,
-     "reproducibilty": 5.0,
-     "transparency": 6.0,
-     "influence": 4.0
+    "score": 69.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 7.5,
+     "rank": 6.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "中国期刊，非 QS 榜",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
    "file_published": "pdf/[2]王熙-A股市场的时变多因子模型.pdf"
   },
   {
-   "id": "P14",
-   "title": "Profitability Persistence and Accounting Information in Chinese Firms",
-   "series": "",
-   "institution": "未核实（arXiv 无机构标注）",
+   "id": "R03",
+   "title": "“技术分析拥抱选股因子”系列研究（十七）：全天涨跌的更好代理变量——首部曲，PLUS的新K线",
+   "series": "技术分析拥抱选股因子系列（十七）",
+   "institution": "东吴证券金融工程",
    "authors": [
-    "Lilian Chien Jiang",
-    "William Guey",
-    "Ziyi Qiao",
-    "Vitor D. de Moura",
-    "Yushi Ma",
-    "José O. Gomes"
+    "高子剑"
    ],
-   "date": "2026-10-30",
+   "date": "2026-12-03",
+   "type": "卖方研报（专题深度）",
+   "factor_note": "KPLUS = PLUS − NRet（PLUS=(2·收盘−最高−最低)/昨收，NRet=开盘/昨收−1），20 日均值 + 市值中性化，把日内路径与隔夜跳空统一到同一方向。样本 2014/01/01–2024/12/31 全体 A 股：月度 IC 均值 −0.049、年化 ICIR −2.329；10 分组多空年化 25.87%、信息比率 2.534、月度胜率 77.10%、最大回撤 6.04%。这是本库 KPLUS_20 实测因子的原文出处。",
+   "url": "http://www3.nxny.com/report/view_6545873.html",
+   "pages": 2,
+   "sha256": "9b2183699edfb4bf",
+   "size": 372657,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "file": "券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf",
+   "meets_standard": false,
+   "std_state": "prose",
+   "credibility": {
+    "score": 66.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 6.0,
+     "rank": 7.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "前 11–30 名口径",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "source_digest": "2026-12-09-券商研报",
+   "file_published": "pdf/券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf"
+  },
+  {
+   "id": "R02",
+   "title": "机器学习金融工程月报：机器学习因子选股月报（2026年12月）",
+   "series": "机器学习因子选股月报",
+   "institution": "西南证券金融工程",
+   "authors": [
+    "郑琳琳",
+    "祝晨宇"
+   ],
+   "date": "2026-12-01",
+   "type": "卖方研报（月度跟踪）",
+   "factor_note": "GAN_GRU 因子（GAN 量价时序特征 + GRU 编码）：全 A 范围 IC 均值 0.1094（2019-02 至 2026-11，月频），多头组合年化超额 20.62%；最新一期 IC 0.0705、近一年 IC 均值 0.0862；行业层面 IC 领先为国防军工 0.2959、计算机 0.2744。",
+   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849455026967/index.phtml",
+   "pages": 2,
+   "sha256": "054363dde4c1b32d",
+   "size": 349649,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "file": "券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf",
+   "meets_standard": false,
+   "std_state": "prose",
+   "credibility": {
+    "score": 66.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 6.0,
+     "rank": 7.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "前 11–30 名口径",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "source_digest": "2026-12-09-券商研报",
+   "file_published": "pdf/券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf"
+  },
+  {
+   "id": "P02",
+   "title": "The Hidden Structure of the Factor Zoo: When Asset Pricing Meets Kolmogorov-Arnold",
+   "series": "",
+   "institution": "Singapore Management University",
+   "authors": [
+    "Peng Liu",
+    "Mengyu Wang",
+    "Youyou Xu",
+    "Hong Zhang"
+   ],
+   "date": "2026-11-30",
    "type": "学术论文（preprint）",
-   "factor_note": "中国上市公司次年 ROE 的持续性：正 ROE 比负 ROE 持续性更强；区分正负 ROE 状态可降低 0.517 个百分点绝对预测误差，8 个会计比率再贡献 0.051 个百分点。盈利因子/质量因子。",
-   "url": "https://arxiv.org/pdf/2612.08059",
-   "pages": 17,
-   "sha256": "06a7414b8afa265b",
-   "size": 264589,
+   "factor_note": "基于 Kolmogorov-Arnold 表示定理的两层 KAPM：内层把公司特征聚合成合成因子、外层映射期望收益，KAN 估计出 8 个合成因子；贝叶斯分析支持 3 因子简约模型即可解释横截面收益。因子降维方法论。",
+   "url": "https://arxiv.org/pdf/2611.41373",
+   "pages": 63,
+   "sha256": "dee3371b86f7e936",
+   "size": 2014174,
    "n_tables": 0,
    "n_ic_tables": 0,
    "n_icir_tables": 0,
@@ -19982,21 +20151,386 @@
    "meets_standard": false,
    "std_state": "academic",
    "credibility": {
-    "score": 53.5,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 5.0,
-     "reputation": 5.5,
-     "reproducibilty": 5.0,
-     "transparency": 6.5,
-     "influence": 5.0
+    "score": 66.0,
+    "grade": "B",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 6.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "QS WUR 2027 #411",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
    "source_digest": "2026-12-09-高校论文",
-   "file": "Profitability_Persistence_and_Accounting_Information_in_Chin.pdf",
-   "file_published": "pdf/Profitability_Persistence_and_Accounting_Information_in_Chin.pdf"
+   "file": "The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf",
+   "file_published": "pdf/The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf"
+  },
+  {
+   "id": "R01",
+   "title": "金工量化投资周报：AI因子超额收益维持稳定",
+   "series": "金工量化投资周报",
+   "institution": "华泰证券金融工程",
+   "authors": [
+    "浦彦恒",
+    "王晨宇"
+   ],
+   "date": "2026-12-06",
+   "type": "卖方研报（定期跟踪）",
+   "factor_note": "全频段深度学习量价融合因子：TOP 层今年以来超额 12.51%（全 A 等权），2017 年初回测以来年化超额 28.05%、5 日 RankIC 均值 11.2%；AI 中证 1000 增强组合年化超额 20.84%、跟踪误差 6.59%、信息比率 3.16。含 IC/IR 口径。原文为公开摘要存档（完整 PDF 需订阅）。",
+   "url": "http://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849880898945/index.phtml",
+   "pages": 1,
+   "sha256": "336640073665e41d",
+   "size": 269411,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "file": "券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf",
+   "meets_standard": false,
+   "std_state": "prose",
+   "credibility": {
+    "score": 62.0,
+    "grade": "C",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 4.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 1.5,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "第一梯队（协会年度排名前 10 口径）",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "source_digest": "2026-12-09-券商研报",
+   "file_published": "pdf/券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf"
+  },
+  {
+   "id": "P10",
+   "title": "Learning Tilt Intensity and Direction in End-to-End Portfolio Optimization (GovE2E)",
+   "series": "",
+   "institution": "浙江理工大学 / 西交利物浦大学",
+   "authors": [
+    "Huijia Wang",
+    "Angelos Stefanidis",
+    "Zhengyong Jiang",
+    "Jionglong Su"
+   ],
+   "date": "2026-12-08",
+   "type": "学术论文（preprint）",
+   "factor_note": "GovE2E 双空间治理框架做端到端组合优化：方向门与分配残差调节个股倾斜，误差预算约束信号预测误差、惩罚项约束风格暴露与主动风险。在 CSI 300 与 S&P 500 上样本外 Sharpe 显著高于等权基准。",
+   "url": "https://arxiv.org/pdf/2612.12578",
+   "pages": 50,
+   "sha256": "e15353e23c385807",
+   "size": 745986,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 60.0,
+    "grade": "C",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 7.0,
+     "rank": 4.5
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 1.0
+    },
+    "rank_basis": "Xi'an Jiaotong-Liverpool #1001–1200",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf",
+   "file_published": "pdf/Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf"
+  },
+  {
+   "id": "P15",
+   "title": "Peer-Relative Cash Flows and the Cross-Section of Stock Returns",
+   "series": "SSRN 7734979",
+   "institution": "University of Chicago, Booth School of Business",
+   "authors": [
+    "Anil Celik"
+   ],
+   "date": "2026-12-01",
+   "type": "工作论文（SSRN）",
+   "factor_note": "把经营现金流（加回研发）与 Form 10-K 文本识别的 25 家最近产品市场同行中位数相减，构造「同行相对现金盈利因子」PR-CP：年化 5.61%（Sharpe 0.92, t=3.80），在 FF6+q5+QMJ+BAB 十因子模型下 α=4.65%（t=5.53）；单季度版 PR-CP-Q 的 Sharpe 1.16（十因子 α=5.61%, t=5.89）；效果集中在低 13F 持仓大盘股。SSRN 原文需登录，此处登记元数据与公开摘要。",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7734979",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 52.0,
+    "grade": "C",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 2.0,
+     "rank": 10.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "QS WUR 2027 #24",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
+  },
+  {
+   "id": "P17",
+   "title": "Across the Capital Structure: Bond Signals and Equity Returns",
+   "series": "SSRN 7527218",
+   "institution": "延世大学（Yonsei University）商学院",
+   "authors": [
+    "Jun Kyung Auh",
+    "Woojung Kim"
+   ],
+   "date": "2026-12-08",
+   "type": "工作论文（SSRN）",
+   "factor_note": "把 26 个特征排序的债券组合共同变动映射到发行人股票，月度样本外 α=0.34%（相对 FF5+动量）；预测来自近期债券市场信息，在中等评级与小盘股中最可靠，信用信息经资本结构渠道延迟传导到股价。跨资产因子候选（A 股适用性取决于公司债数据可得性）。SSRN 原文需登录。",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7527218",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 44.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 1.0,
+     "rank": 9.5
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "QS WUR 2027 #42",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
+  },
+  {
+   "id": "P08",
+   "title": "A General Randomized Test for Alpha",
+   "series": "DOI 10.1080/01621459.2026.2735067",
+   "institution": "King's College London / University of Cambridge",
+   "authors": [
+    "Daniele Massacci",
+    "Lucio Sarno",
+    "Lorenzo Trapani",
+    "Pierluigi Vallarino"
+   ],
+   "date": "2026-09-28",
+   "type": "学术论文（期刊 JASA）",
+   "factor_note": "逐方程估计的随机化 Alpha 检验：不需要估计协方差矩阵，允许 N、T 同时趋于无穷且 N 可快于 T，可容纳条件异方差、非正态与强截面相依，以 S&P 500 应用。因子模型检验方法论（期刊付费，登记元数据+DOI）。",
+   "url": "https://doi.org/10.1080/01621459.2026.2735067",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 40.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 0.0,
+     "rank": 10.0
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "Cambridge #2 / KCL #37",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
+  },
+  {
+   "id": "R04",
+   "title": "深度学习因子周报：Score_v5 因子今年相对中证全指超额 45.05%（同系列最近公开一期）",
+   "series": "深度学习因子周报",
+   "institution": "华源证券金融工程",
+   "authors": [
+    "杨怡玲",
+    "陶文启"
+   ],
+   "date": "2026-10-13",
+   "type": "卖方研报（每周跟踪）",
+   "factor_note": "Score_v5/v4/v3fast/v2/v1 系列深度学习因子分指数超额：中证全指 score_v5 今年以来 45.05%、沪深300 score_v1 44.80%、中证500 score_v4 41.82%、中证1000 score_v4 34.06%；指增组合今年以来 11.48%/18.29%/16.83%。注：日报引用的是 2026-12-06 一期（中证全指 51.58%），新浪公开页仅到本期的 10-13 版，此处存档该版并标注差异。",
+   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/845220182638/index.phtml",
+   "pages": 2,
+   "sha256": "24f574b9b8121f9f",
+   "size": 247171,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "file": "券商研报_华源证券_深度学习因子周报_Score_v5_20261013.pdf",
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 39.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 2.5,
+     "rank": 6.0
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "其他持牌券商研究所",
+    "meets_standard": false,
+    "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
+   },
+   "source_digest": "2026-12-09-券商研报",
+   "file_published": "pdf/券商研报_华源证券_深度学习因子周报_Score_v5_20261013.pdf"
+  },
+  {
+   "id": "P09",
+   "title": "Generalized Principal Component Analysis for Large-dimensional Matrix Factor Model",
+   "series": "DOI 10.1016/j.jeconom.2026.106359",
+   "institution": "山东大学金融研究院 / 中国科学院大学",
+   "authors": [
+    "Yong He",
+    "Yujie Hou",
+    "Haixia Liu",
+    "Yalin Wang"
+   ],
+   "date": "2026-12-03",
+   "type": "学术论文（期刊 Journal of Econometrics）",
+   "factor_note": "为大维矩阵因子模型提出考虑异方差性的广义 PCA（基于伪似然函数），在金融组合数据集上做实证。矩阵因子模型降维方法论（期刊付费）。",
+   "url": "https://doi.org/10.1016/j.jeconom.2026.106359",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 36.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 1.0,
+     "rank": 7.5
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "Shandong ~#250–300 / UCAS ~#100–150",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
   },
   {
    "id": "P11",
@@ -20022,17 +20556,28 @@
    "meets_standard": false,
    "std_state": "academic",
    "credibility": {
-    "score": 50.2,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 5.0,
-     "reputation": 5.0,
-     "reproducibilty": 4.0,
-     "transparency": 6.5,
-     "influence": 5.0
+    "score": 36.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+    "components": {
+     "reproducibilty": 6.0,
+     "rank": 0.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "机构无法核实，按 0 分（不猜测、不用均分代替）",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Look_Ahead_Bias_and_Point_in_Time_Modeling_in_LLM_Based_Fina.pdf",
@@ -20067,18 +20612,243 @@
    "meets_standard": false,
    "std_state": "none",
    "credibility": {
-    "score": 45.0,
-    "grade": "C",
-    "meets_standard": false,
-    "components": {
-     "institution": 5.0,
-     "reputation": 5.0,
-     "reproducibilty": 2.0,
-     "transparency": 5.0,
-     "influence": 6.0
+    "score": 33.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
     },
-    "note": "平台文档只定义字段与口径，无因子测试结果"
+    "components": {
+     "reproducibilty": 3.5,
+     "rank": 3.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "其他来源（数据平台/期刊等），按基准 3 分计入",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    }
+  },
+  {
+   "id": "P14",
+   "title": "Profitability Persistence and Accounting Information in Chinese Firms",
+   "series": "",
+   "institution": "未核实（arXiv 无机构标注）",
+   "authors": [
+    "Lilian Chien Jiang",
+    "William Guey",
+    "Ziyi Qiao",
+    "Vitor D. de Moura",
+    "Yushi Ma",
+    "José O. Gomes"
+   ],
+   "date": "2026-10-30",
+   "type": "学术论文（preprint）",
+   "factor_note": "中国上市公司次年 ROE 的持续性：正 ROE 比负 ROE 持续性更强；区分正负 ROE 状态可降低 0.517 个百分点绝对预测误差，8 个会计比率再贡献 0.051 个百分点。盈利因子/质量因子。",
+   "url": "https://arxiv.org/pdf/2612.08059",
+   "pages": 17,
+   "sha256": "06a7414b8afa265b",
+   "size": 264589,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "academic",
+   "credibility": {
+    "score": 30.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 5.0,
+     "rank": 0.0
+    },
+    "repro_items": {
+     "因子公式/构造": 2.0,
+     "数据口径": 1.5,
+     "样本期与市场范围": 1.5,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "机构无法核实，按 0 分（不猜测、不用均分代替）",
+    "meets_standard": false,
+    "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
+   },
+   "source_digest": "2026-12-09-高校论文",
+   "file": "Profitability_Persistence_and_Accounting_Information_in_Chin.pdf",
+   "file_published": "pdf/Profitability_Persistence_and_Accounting_Information_in_Chin.pdf"
+  },
+  {
+   "id": "EXT-03",
+   "title": "金融工程深度：多因子量化投资框架梳理",
+   "institution": "浙商证券金工",
+   "authors": [
+    "浙商证券金融工程团队"
+   ],
+   "date": "2021",
+   "type": "卖方深度研报",
+   "file": null,
+   "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=761938949187",
+   "factor_note": "多因子框架综述；IC/ICIR 仅作方法示例，无逐因子测试表",
+   "overrides": {
+    "institution": 7.5,
+    "reputation": 6.0,
+    "reproducibilty": 4.0,
+    "influence": 5.0
+   },
+   "pages": 0,
+   "sha256": "",
+   "ic_tables": [],
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 26.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 0.0,
+     "rank": 6.5
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "其他持牌券商研究所",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   }
+  },
+  {
+   "id": "P16",
+   "title": "Two Idiosyncratic Volatility Puzzles",
+   "series": "SSRN 7731819",
+   "institution": "Baylor University, Hankamer School of Business",
+   "authors": [
+    "Andrew L. Detzel"
+   ],
+   "date": "2026-11-30",
+   "type": "工作论文（SSRN）",
+   "factor_note": "把已实现特质波动率分解为样本外可预测分量（expected IVOL）与暂时分量：expected IVOL 作为套利风险指标在过度定价股票中强烈负向、低估股票中正向预测收益，高情绪期后最强、可持续两年；暂时分量在所有错误定价分组中均负向预测收益。为 IVOL 因子分解提供框架。SSRN 原文需登录。",
+   "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7731819",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 22.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 1.0,
+     "rank": 4.0
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 1.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "QS WUR 2027 #1201–1400",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
+  },
+  {
+   "id": "P12",
+   "title": "Aggregate Net Share Issuance and Stock Market Returns: A Time-Series Analysis",
+   "series": "DOI 10.1111/fire.70094",
+   "institution": "Central Connecticut State University / University of Hartford / University of Idaho",
+   "authors": [
+    "Eddie Y. Chen",
+    "Linda H. Chen",
+    "George J. Jiang",
+    "Vicky L. Luo"
+   ],
+   "date": "2026-12-03",
+   "type": "学术论文（期刊 Financial Review）",
+   "factor_note": "总量层面净股票发行（NSI）是未来股市收益的强预测因子，样本内外均显著；预测能力仅在低投资者情绪期间显著，主要由权益发行驱动。时序收益预测因子（期刊付费）。",
+   "url": "https://doi.org/10.1111/fire.70094",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "meta",
+   "credibility": {
+    "score": 16.0,
+    "grade": "D",
+    "rubric": "v2",
+    "weights": {
+     "reproducibilty": 0.6,
+     "rank": 0.4
+    },
+    "components": {
+     "reproducibilty": 0.0,
+     "rank": 4.0
+    },
+    "repro_items": {
+     "因子公式/构造": 0.0,
+     "数据口径": 0.0,
+     "样本期与市场范围": 0.0,
+     "IC/ICIR 数值": 0.0,
+     "分层或多空收益": 0.0,
+     "交易成本假设": 0.0
+    },
+    "rank_basis": "均未上榜",
+    "meets_standard": false,
+    "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
+   },
+   "source_digest": "2026-12-09-券商研报"
   }
- ]
+ ],
+ "rubric": {
+  "version": "v2",
+  "weights": {
+   "reproducibilty": 0.6,
+   "rank": 0.4
+  },
+  "note": "华泰多因子11 仅作参考样例，非硬性门槛"
+ }
 }
