@@ -2,10 +2,10 @@
 
 站点：**https://hanming-c.github.io/factor-lit/**
 
-- 文献 **48** 篇；按收录标准分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、学术范式 **3** 篇、表格为图片 **7** 篇、背景资料 **14** 篇
-- 原文 PDF **46** 份，合计 **109.2 MB**（位于 `pdf/` 目录）
+- 文献 **69** 篇；按收录标准分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、学术范式 **14** 篇、表格为图片 **7** 篇、背景资料 **15** 篇
+- 原文 PDF **61** 份，合计 **136.1 MB**（位于 `pdf/` 目录）
 - 因子测试可核对行数 **1798** 行
-- 生成时间：2026-12-10 11:43
+- 生成时间：2026-12-10 11:53
 
 ## 收录标准
 
@@ -50,6 +50,6 @@ python3 ~/Desktop/agentmatrix-research/scripts/lit/publish_library.py
 
 ## 统计
 
-按机构：华泰证券金融工程 40、Journal of Financial Economics 1、NBER Working Paper 1、海通证券金工 1、申万宏源金工 1、东方证券金工 1、浙商证券金工 1、西南大学学报（自然科学版） 1、Tushare Pro 官方文档 1
+按机构：华泰证券金融工程 41、未核实（arXiv 无机构标注） 2、Journal of Financial Economics 1、NBER Working Paper 1、University of Chicago, Booth School of Business 1、King's College London / University of Cambridge 1、东吴证券金融工程 1、清华大学经济管理学院 1、UC San Diego / CUHK / Washington University in St. Louis 1、New York University 1、Humboldt-Universität zu Berlin / University of Copenhagen 1、香港中文大学商学院金融系 1、延世大学（Yonsei University）商学院 1、Boston University 1、海通证券金工 1、西南证券金融工程 1、山东大学金融研究院 / 中国科学院大学 1、华源证券金融工程 1、申万宏源金工 1、Singapore Management University 1、Indian Institute of Technology Guwahati 1、东方证券金工 1、浙商证券金工 1、Central Connecticut State University / University of Hartford / University of Idaho 1、Baylor University, Hankamer School of Business 1、浙江理工大学 / 西交利物浦大学 1、西南大学学报（自然科学版） 1、Tushare Pro 官方文档 1
 
-按可信度分级：A 5 篇、B 39 篇、C 4 篇
+按可信度分级：A 14 篇、B 45 篇、C 10 篇
