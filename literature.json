@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10 12:23",
+ "generated_at": "2026-12-21 09:39",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "institution": 0.3,
@@ -20281,6 +20281,111 @@
    "source_digest": "2026-12-09-高校论文",
    "file": "Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf",
    "file_published": "pdf/Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf"
+  },
+  {
+   "id": "ADD-202612210939",
+   "title": "因子选股系列：收益共振与网络中心性因子研究",
+   "series": "",
+   "institution": "西南证券金融工程",
+   "authors": "郑琳琳,盛宝丹",
+   "date": "2026-12-17",
+   "type": "卖方深度研报",
+   "factor_note": "PC1 RankIC 7.27% Katz RankIC 6.19% 2017-2026 A股。C级61分标参考。",
+   "url": "https://www.fxbaogao.com/detail/5962929",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "source_digest": "2026-12-21-券商研报"
+  },
+  {
+   "id": "ADD-202612210939",
+   "title": "ETF申赎非基本面冲击个股反转因子与市场择时策略研究",
+   "series": "",
+   "institution": "西南证券金融工程",
+   "authors": "郑琳琳",
+   "date": "2026-12-11",
+   "type": "卖方深度研报",
+   "factor_note": "EFPI10 RankIC 3.78% ICIR 1.62 35页。C级64分标参考。",
+   "url": "https://www.fxbaogao.com/detail/5955657",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "source_digest": "2026-12-21-券商研报"
+  },
+  {
+   "id": "ADD-202612210939",
+   "title": "技术分析拥抱选股因子2026年11月更新量价因子的月度效应",
+   "series": "",
+   "institution": "东吴证券金融工程",
+   "authors": "高子剑",
+   "date": "2026-12-18",
+   "type": "卖方深度研报",
+   "factor_note": "14因子分月ICIR STR年化34.25% ICIR-1.71 29页。B级79分。",
+   "url": "https://m.hibor.com.cn/wap_detail.aspx?id=dd96d6a9d4e7dfecc96b5d224929cd9f",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "source_digest": "2026-12-21-券商研报"
   },
   {
    "id": "P15",
