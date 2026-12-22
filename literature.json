@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 15:20",
+ "generated_at": "2026-12-22 15:02",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "institution": 0.3,
@@ -20485,7 +20485,7 @@
    },
    "summary": "国泰君安数量化专题之九十三，给出 191 个基于短周期价量特征的 alpha 因子定义与单因子测试结果；本库据此收录 180 条，公式照抄原文，IC/ICIR 只在原文给出时填写。",
    "file": "国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf",
-   "file_published": null,
+   "file_published": "pdf/国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf",
    "n_factors": 0
   },
   {
@@ -20525,7 +20525,7 @@
     "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
    },
    "file": "WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf",
-   "file_published": null,
+   "file_published": "pdf/WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf",
    "n_factors": 0
   },
   {
@@ -20564,7 +20564,7 @@
     "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
    },
    "file": "ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf",
-   "file_published": null,
+   "file_published": "pdf/ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf",
    "n_factors": 0
   },
   {

@@ -38,10 +38,15 @@ def collect_pdfs(lib: dict) -> dict:
         if not f:
             continue
         src = (EXT / f) if (EXT / f).exists() else (RAW / f)
+        dst_name = "pdf/" + norm_name(f)
         if not src.exists():
+            # 手工补进来的 PDF 直接放在 pdf/ 里：保留它，不要判成缺失
+            if (WORK / dst_name).exists():
+                mapping[f] = dst_name
+                e["file_published"] = dst_name
+                continue
             e["file_published"] = None
             continue
-        dst_name = "pdf/" + norm_name(src.name)
         (WORK / "pdf").mkdir(exist_ok=True)
         shutil.copy2(src, WORK / dst_name)
         mapping[f] = dst_name
@@ -348,8 +353,9 @@ def main() -> None:
     (DATA / "literature_bundle.json").write_text(
         json.dumps(lib, ensure_ascii=False, indent=1), encoding="utf-8")
     # keep the canonical metadata file in sync (file_published must survive rebuilds)
-    (DATA / "literature.json").write_text(
-        json.dumps(lib, ensure_ascii=False, indent=1), encoding="utf-8")
+    blob = json.dumps(lib, ensure_ascii=False, indent=1)
+    (DATA / "literature.json").write_text(blob, encoding="utf-8")
+    (WORK / "literature.json").write_text(blob, encoding="utf-8")   # 发布到 GitHub 的副本
     html = HTML.replace("__DATA__", json.dumps(lib, ensure_ascii=False))
     (WORK / "index.html").write_text(html, encoding="utf-8")
     n_pdf = len(list((WORK / "pdf").glob("*.pdf")))
