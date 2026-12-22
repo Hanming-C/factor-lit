@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 15:02",
+ "generated_at": "2026-12-22 17:07",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "institution": 0.3,
@@ -2740,7 +2740,10 @@
     "meets_standard": true
    },
    "file_published": "pdf/华泰金工_多因子11-华泰单因子测试之海量技术因子20190521.pdf",
-   "n_factors": 0
+   "n_factors": 0,
+   "url_alts": [
+    "https://crm.htsc.com.cn/doc/2019/10750101/dae9cd9e-c2cd-4f05-bb6c-e5ac8d216d3d.pdf"
+   ]
   },
   {
    "id": "HT-多因子10-20190104",
@@ -12767,7 +12770,10 @@
     "meets_standard": true
    },
    "file_published": "pdf/华泰金工_行业轮动3-财务质量因子在行业配置中的应用20180817.pdf",
-   "n_factors": 0
+   "n_factors": 0,
+   "url_alts": [
+    "https://crm.htsc.com.cn/doc/2018/10750101/d99df48b-847b-4522-b8a0-14ed9f6f2aef.pdf"
+   ]
   },
   {
    "id": "HT-基本面选股10-20170822",
@@ -20614,7 +20620,10 @@
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
    "source_digest": "2026-12-09-券商研报",
-   "n_factors": 0
+   "n_factors": 0,
+   "url_alts": [
+    "https://doi.org/10.2139/ssrn.7734979"
+   ]
   },
   {
    "id": "P17",
@@ -20664,7 +20673,10 @@
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
    "source_digest": "2026-12-09-券商研报",
-   "n_factors": 0
+   "n_factors": 0,
+   "url_alts": [
+    "https://doi.org/10.2139/ssrn.7527218"
+   ]
   },
   {
    "id": "P08",
@@ -21085,7 +21097,10 @@
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
    "source_digest": "2026-12-09-券商研报",
-   "n_factors": 0
+   "n_factors": 0,
+   "url_alts": [
+    "https://doi.org/10.2139/ssrn.7731819"
+   ]
   },
   {
    "id": "P12",
@@ -21519,7 +21534,7 @@
    "authors": [],
    "date": "",
    "type": "卖方研报（摘要页）",
-   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849880898945/index.phtml",
+   "url": "https://stock.finance.sina.com.cn/stock/go.php/vReport_Show/kind/11/rptid/849892482229/index.phtml",
    "link_status": "可打开（网页实测）",
    "n_factors": 1,
    "file": null,
@@ -21696,6 +21711,130 @@
    },
    "summary": "平台字段或公开公式体系，无单独原文；本库 8 条因子使用",
    "factor_note": "JQ/GM 风格族"
+  },
+  {
+   "id": "SRC-5a91a335",
+   "title": "Auto-Alpha: A Framework for Autonomous Factor Research",
+   "series": "",
+   "institution": "arXiv:2611.25732，2026-11-19",
+   "authors": [],
+   "date": "",
+   "type": "学术论文（arXiv）",
+   "url": "https://arxiv.org/abs/2611.25732",
+   "link_status": "可打开（网页实测）",
+   "n_factors": 1,
+   "file": null,
+   "file_published": null,
+   "pages": null,
+   "sha256": "",
+   "size": null,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "link",
+   "credibility": {
+    "score": null,
+    "grade": "—",
+    "components": {}
+   },
+   "summary": "因子库引用的来源，1 条因子使用；可打开（网页实测）",
+   "factor_note": ""
+  },
+  {
+   "id": "SRC-aa69c288",
+   "title": "AlphaRLM: Aligning Language Models for Literature-Grounded Symbolic Factor Discovery",
+   "series": "",
+   "institution": "哈尔滨工业大学 & 中国科学技术大学，arXiv:2610.14959 v3，2026-10-15",
+   "authors": [],
+   "date": "",
+   "type": "学术论文（arXiv）",
+   "url": "https://arxiv.org/abs/2610.14959",
+   "link_status": "可打开（网页实测）",
+   "n_factors": 1,
+   "file": null,
+   "file_published": null,
+   "pages": null,
+   "sha256": "",
+   "size": null,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "link",
+   "credibility": {
+    "score": null,
+    "grade": "—",
+    "components": {}
+   },
+   "summary": "因子库引用的来源，1 条因子使用；可打开（网页实测）",
+   "factor_note": ""
+  },
+  {
+   "id": "SRC-09462f17",
+   "title": "Interpretable Factor Decomposition for Decision Intelligence: Evidence from China's A-Share Market",
+   "series": "",
+   "institution": "arXiv:2606.12843，2026-07-20",
+   "authors": [],
+   "date": "",
+   "type": "学术论文（arXiv）",
+   "url": "https://arxiv.org/abs/2606.12843",
+   "link_status": "可打开（网页实测）",
+   "n_factors": 1,
+   "file": null,
+   "file_published": null,
+   "pages": null,
+   "sha256": "",
+   "size": null,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "link",
+   "credibility": {
+    "score": null,
+    "grade": "—",
+    "components": {}
+   },
+   "summary": "因子库引用的来源，1 条因子使用；可打开（网页实测）",
+   "factor_note": ""
+  },
+  {
+   "id": "SRC-375651e1",
+   "title": "Machine Learning and Stock Return Predictability: Out-of-Sample Evidence from China's Growth Boards",
+   "series": "",
+   "institution": "Financial Economics Research 2026, 3(8)，Yuanyu Hao",
+   "authors": [],
+   "date": "",
+   "type": "学术论文（期刊）",
+   "url": "https://doi.org/10.70267/fer.v3n8.131150",
+   "link_status": "DOI 可解析（跳转出版社）",
+   "n_factors": 2,
+   "file": null,
+   "file_published": null,
+   "pages": null,
+   "sha256": "",
+   "size": null,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "link",
+   "credibility": {
+    "score": null,
+    "grade": "—",
+    "components": {}
+   },
+   "summary": "因子库引用的来源，2 条因子使用；DOI 可解析（跳转出版社）",
+   "factor_note": ""
   }
  ],
  "rubric": {
