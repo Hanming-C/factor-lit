@@ -2739,7 +2739,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子11-华泰单因子测试之海量技术因子20190521.pdf"
+   "file_published": "pdf/华泰金工_多因子11-华泰单因子测试之海量技术因子20190521.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子10-20190104",
@@ -4009,7 +4010,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子10-因子合成方法实证分析20190104.pdf"
+   "file_published": "pdf/华泰金工_多因子10-因子合成方法实证分析20190104.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能42-人工智能42",
@@ -4574,7 +4576,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能42-图神经网络选股与Qlib实践.pdf"
+   "file_published": "pdf/华泰金工_人工智能42-图神经网络选股与Qlib实践.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能21-人工智能21",
@@ -4999,7 +5002,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能21-基于遗传规划的选股因子挖掘.pdf"
+   "file_published": "pdf/华泰金工_人工智能21-基于遗传规划的选股因子挖掘.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能28-人工智能28",
@@ -5096,7 +5100,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能28-基于量价的人工智能选股体系概览.pdf"
+   "file_published": "pdf/华泰金工_人工智能28-基于量价的人工智能选股体系概览.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能32-人工智能32",
@@ -5227,7 +5232,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能32-AlphaNet-因子挖掘神经网络.pdf"
+   "file_published": "pdf/华泰金工_人工智能32-AlphaNet-因子挖掘神经网络.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能41-人工智能41",
@@ -5534,7 +5540,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能41-基于BERT的分析师研报情感因子.pdf"
+   "file_published": "pdf/华泰金工_人工智能41-基于BERT的分析师研报情感因子.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子6-20170327",
@@ -8039,7 +8046,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子6-华泰单因子测试之波动率类因子20170327.pdf"
+   "file_published": "pdf/华泰金工_多因子6-华泰单因子测试之波动率类因子20170327.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子7-20180517",
@@ -8674,7 +8682,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子7-华泰单因子测试之资金流向因子20180517.pdf"
+   "file_published": "pdf/华泰金工_多因子7-华泰单因子测试之资金流向因子20180517.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子9-20181214",
@@ -9286,7 +9295,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子9-华泰单因子测试之一致预期因子20181214.pdf"
+   "file_published": "pdf/华泰金工_多因子9-华泰单因子测试之一致预期因子20181214.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能37-人工智能37",
@@ -9395,7 +9405,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_人工智能37-舆情因子和BERT情感分类模型.pdf"
+   "file_published": "pdf/华泰金工_人工智能37-舆情因子和BERT情感分类模型.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子8-20180525",
@@ -11314,7 +11325,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子8-华泰单因子测试之财务质量因子20180525.pdf"
+   "file_published": "pdf/华泰金工_多因子8-华泰单因子测试之财务质量因子20180525.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-行业轮动3-20180817",
@@ -12754,7 +12766,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_行业轮动3-财务质量因子在行业配置中的应用20180817.pdf"
+   "file_published": "pdf/华泰金工_行业轮动3-财务质量因子在行业配置中的应用20180817.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股10-20170822",
@@ -13097,7 +13110,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_基本面选股10-华泰价值选股之现金流因子研究20170822.pdf"
+   "file_published": "pdf/华泰金工_基本面选股10-华泰价值选股之现金流因子研究20170822.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股6-20170424",
@@ -13214,7 +13228,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_基本面选股6-华泰价值选股之低市收率港股模型20170424.pdf"
+   "file_published": "pdf/华泰金工_基本面选股6-华泰价值选股之低市收率港股模型20170424.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股8-20170609",
@@ -13384,7 +13399,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_基本面选股8-华泰价值选股之“漂亮50”选股模型20170609.pdf"
+   "file_published": "pdf/华泰金工_基本面选股8-华泰价值选股之“漂亮50”选股模型20170609.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子13-多因子13：",
@@ -16218,7 +16234,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子13-华泰单因子测试之历史分位数因子.pdf"
+   "file_published": "pdf/华泰金工_多因子13-华泰单因子测试之历史分位数因子.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子4-20161220",
@@ -16907,7 +16924,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子4-华泰单因子测试之动量类因子20161220.pdf"
+   "file_published": "pdf/华泰金工_多因子4-华泰单因子测试之动量类因子20161220.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子5-20170109",
@@ -17914,7 +17932,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_多因子5-华泰单因子测试之换手率类因子20170109.pdf"
+   "file_published": "pdf/华泰金工_多因子5-华泰单因子测试之换手率类因子20170109.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-红利系列2-20170419",
@@ -18098,7 +18117,8 @@
     "rank_basis": "第一梯队（协会年度排名前 10 口径）",
     "meets_standard": true
    },
-   "file_published": "pdf/华泰金工_红利系列2-红利因子的有效性研究20170419.pdf"
+   "file_published": "pdf/华泰金工_红利系列2-红利因子的有效性研究20170419.pdf",
+   "n_factors": 0
   },
   {
    "id": "P04",
@@ -18149,7 +18169,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf",
-   "file_published": "pdf/Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf"
+   "file_published": "pdf/Published_Return_Predictors_from_Machine_Learning_to_Large_L.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股5-20170405",
@@ -18211,7 +18232,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股5-华泰价值选股之高股息港股模型20170405.pdf"
+   "file_published": "pdf/华泰金工_基本面选股5-华泰价值选股之高股息港股模型20170405.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能34-人工智能34",
@@ -18270,7 +18292,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_人工智能34-再探AlphaNet-结构和特征优化.pdf"
+   "file_published": "pdf/华泰金工_人工智能34-再探AlphaNet-结构和特征优化.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-因子周期1-20180605",
@@ -18331,7 +18354,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_因子周期1-因子收益率的周期性研究初探20180605.pdf"
+   "file_published": "pdf/华泰金工_因子周期1-因子收益率的周期性研究初探20180605.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股7-20170520",
@@ -18393,7 +18417,8 @@
     "meets_standard": true,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股7-华泰价值选股之低市收率A股模型II20170520.pdf"
+   "file_published": "pdf/华泰金工_基本面选股7-华泰价值选股之低市收率A股模型II20170520.pdf",
+   "n_factors": 0
   },
   {
    "id": "P01",
@@ -18446,7 +18471,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Structural_Attention_and_Sentiment.pdf",
-   "file_published": "pdf/Structural_Attention_and_Sentiment.pdf"
+   "file_published": "pdf/Structural_Attention_and_Sentiment.pdf",
+   "n_factors": 0
   },
   {
    "id": "P06",
@@ -18496,7 +18522,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf",
-   "file_published": "pdf/Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf"
+   "file_published": "pdf/Interpretable_Systematic_Risk_around_the_Clock_v2_.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-06",
@@ -18553,7 +18580,8 @@
     "meets_standard": false,
     "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "file_published": "pdf/[6]FamaFrench2015-FiveFactor.pdf"
+   "file_published": "pdf/[6]FamaFrench2015-FiveFactor.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-09",
@@ -18608,7 +18636,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/[9]海通证券-选股因子系列98.pdf"
+   "file_published": "pdf/[9]海通证券-选股因子系列98.pdf",
+   "n_factors": 0
   },
   {
    "id": "P05",
@@ -18664,7 +18693,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf",
-   "file_published": "pdf/Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf"
+   "file_published": "pdf/Lookahead_Bias_in_Large_Language_Models_Measurement_and_Miti.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能23-人工智能23",
@@ -18726,7 +18756,8 @@
     "meets_standard": true,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_人工智能23-再探基于遗传规划的选股因子挖掘.pdf"
+   "file_published": "pdf/华泰金工_人工智能23-再探基于遗传规划的选股因子挖掘.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-因子周期3-20190325",
@@ -18788,7 +18819,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_因子周期3-市值因子收益与经济结构的关系20190325.pdf"
+   "file_published": "pdf/华泰金工_因子周期3-市值因子收益与经济结构的关系20190325.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-行业轮动5-20181129",
@@ -18849,7 +18881,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_行业轮动5-估值因子在行业配置中的应用20181129.pdf"
+   "file_published": "pdf/华泰金工_行业轮动5-估值因子在行业配置中的应用20181129.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股1-20160626",
@@ -18910,7 +18943,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股1-华泰基本面选股之高股息率模型20160626.pdf"
+   "file_published": "pdf/华泰金工_基本面选股1-华泰基本面选股之高股息率模型20160626.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股4-20170209",
@@ -18972,7 +19006,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股4-华泰价值选股系列之FFScore模型20170209.pdf"
+   "file_published": "pdf/华泰金工_基本面选股4-华泰价值选股系列之FFScore模型20170209.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能39-人工智能39",
@@ -19031,7 +19066,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_人工智能39-周频量价选股模型的组合优化实证.pdf"
+   "file_published": "pdf/华泰金工_人工智能39-周频量价选股模型的组合优化实证.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子2-20160929",
@@ -19092,7 +19128,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_多因子2-华泰单因子测试之估值类因子20160929.pdf"
+   "file_published": "pdf/华泰金工_多因子2-华泰单因子测试之估值类因子20160929.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-多因子3-20161031",
@@ -19153,7 +19190,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_多因子3-华泰单因子测试之成长类因子20161031.pdf"
+   "file_published": "pdf/华泰金工_多因子3-华泰单因子测试之成长类因子20161031.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-GEN-桑土之防：结",
@@ -19215,7 +19253,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_桑土之防-结构化多因子风险模型.pdf"
+   "file_published": "pdf/华泰金工_桑土之防-结构化多因子风险模型.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-行业轮动4-20181023",
@@ -19276,7 +19315,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_行业轮动4-动量增强因子在行业配置中的应用20181023.pdf"
+   "file_published": "pdf/华泰金工_行业轮动4-动量增强因子在行业配置中的应用20181023.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-人工智能43-人工智能43",
@@ -19337,7 +19377,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_人工智能43-因子观点融入机器学习.pdf"
+   "file_published": "pdf/华泰金工_人工智能43-因子观点融入机器学习.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-因子周期2-20181011",
@@ -19399,7 +19440,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_因子周期2-周期视角下的因子投资时钟20181011.pdf"
+   "file_published": "pdf/华泰金工_因子周期2-周期视角下的因子投资时钟20181011.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股2-20160708",
@@ -19460,7 +19502,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股2-华泰基本面选股之低市收率模型20160708.pdf"
+   "file_published": "pdf/华泰金工_基本面选股2-华泰基本面选股之低市收率模型20160708.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股3-20161206",
@@ -19522,7 +19565,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股3-华泰价值选股系列之相对市盈率20161206.pdf"
+   "file_published": "pdf/华泰金工_基本面选股3-华泰价值选股系列之相对市盈率20161206.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-基本面选股9-20170719",
@@ -19584,7 +19628,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_基本面选股9-华泰价值选股之相对市盈率港股模型20170719.pdf"
+   "file_published": "pdf/华泰金工_基本面选股9-华泰价值选股之相对市盈率港股模型20170719.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-07",
@@ -19642,7 +19687,8 @@
     "meets_standard": false,
     "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "file_published": "pdf/[7]HouXueZhang-NBERw18435.pdf"
+   "file_published": "pdf/[7]HouXueZhang-NBERw18435.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-05",
@@ -19697,7 +19743,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/[5]申万宏源-中美股市风格共振.pdf"
+   "file_published": "pdf/[5]申万宏源-中美股市风格共振.pdf",
+   "n_factors": 0
   },
   {
    "id": "P03",
@@ -19748,7 +19795,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "The_Construction_Premium.pdf",
-   "file_published": "pdf/The_Construction_Premium.pdf"
+   "file_published": "pdf/The_Construction_Premium.pdf",
+   "n_factors": 0
   },
   {
    "id": "P13",
@@ -19800,7 +19848,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf",
-   "file_published": "pdf/Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf"
+   "file_published": "pdf/Avoid_the_Winners_Momentum_and_Reversal_Among_Single_Market_.pdf",
+   "n_factors": 0
   },
   {
    "id": "P07",
@@ -19851,7 +19900,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "VolSDEFactor_Learning_Symbolic_Factors_for_Stochastic_Volati.pdf",
-   "file_published": "pdf/VolSDEFactor_Learning_Symbolic_Factors_for_Stochastic_Volati.pdf"
+   "file_published": "pdf/VolSDEFactor_Learning_Symbolic_Factors_for_Stochastic_Volati.pdf",
+   "n_factors": 0
   },
   {
    "id": "HT-GEN-20170313",
@@ -19912,7 +19962,8 @@
     "meets_standard": true,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/华泰金工_五因子模型A股实证研究20170313.pdf"
+   "file_published": "pdf/华泰金工_五因子模型A股实证研究20170313.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-08",
@@ -19967,7 +20018,8 @@
     "meets_standard": false,
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
-   "file_published": "pdf/[8]东方证券-高波动风格强势.pdf"
+   "file_published": "pdf/[8]东方证券-高波动风格强势.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-02",
@@ -20022,7 +20074,8 @@
     "meets_standard": false,
     "note": "学术资产定价范式不给 IC/ICIR 口径，按因子构造与溢价估计计分"
    },
-   "file_published": "pdf/[2]王熙-A股市场的时变多因子模型.pdf"
+   "file_published": "pdf/[2]王熙-A股市场的时变多因子模型.pdf",
+   "n_factors": 0
   },
   {
    "id": "R03",
@@ -20072,7 +20125,8 @@
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf"
+   "file_published": "pdf/券商研报_东吴证券_技术分析拥抱选股因子十七_PLUS的新K线_20261203.pdf",
+   "n_factors": 0
   },
   {
    "id": "R02",
@@ -20123,7 +20177,8 @@
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf"
+   "file_published": "pdf/券商研报_西南证券_机器学习因子选股月报_2026年12月_20261201.pdf",
+   "n_factors": 0
   },
   {
    "id": "P02",
@@ -20176,7 +20231,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf",
-   "file_published": "pdf/The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf"
+   "file_published": "pdf/The_Hidden_Structure_of_the_Factor_Zoo_When_Asset_Pricing_Me.pdf",
+   "n_factors": 0
   },
   {
    "id": "R01",
@@ -20227,7 +20283,8 @@
     "note": "IC/ICIR 数值一项未取得（原文未披露或表格为图片），评级封顶 B；"
    },
    "source_digest": "2026-12-09-券商研报",
-   "file_published": "pdf/券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf"
+   "file_published": "pdf/券商研报_华泰证券_金工量化投资周报_AI因子超额收益维持稳定_20261206.pdf",
+   "n_factors": 0
   },
   {
    "id": "P10",
@@ -20280,14 +20337,15 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf",
-   "file_published": "pdf/Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf"
+   "file_published": "pdf/Learning_Tilt_Intensity_and_Direction_in_End_to_End_Portfoli.pdf",
+   "n_factors": 0
   },
   {
    "id": "ADD-202612210939",
    "title": "因子选股系列：收益共振与网络中心性因子研究",
    "series": "",
    "institution": "西南证券金融工程",
-   "authors": "郑琳琳,盛宝丹",
+   "authors": [],
    "date": "2026-12-17",
    "type": "卖方深度研报",
    "factor_note": "PC1 RankIC 7.27% Katz RankIC 6.19% 2017-2026 A股。C级61分标参考。",
@@ -20315,14 +20373,15 @@
     },
     "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
    },
-   "source_digest": "2026-12-21-券商研报"
+   "source_digest": "2026-12-21-券商研报",
+   "n_factors": 0
   },
   {
    "id": "ADD-202612210939",
    "title": "ETF申赎非基本面冲击个股反转因子与市场择时策略研究",
    "series": "",
    "institution": "西南证券金融工程",
-   "authors": "郑琳琳",
+   "authors": [],
    "date": "2026-12-11",
    "type": "卖方深度研报",
    "factor_note": "EFPI10 RankIC 3.78% ICIR 1.62 35页。C级64分标参考。",
@@ -20350,14 +20409,15 @@
     },
     "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
    },
-   "source_digest": "2026-12-21-券商研报"
+   "source_digest": "2026-12-21-券商研报",
+   "n_factors": 0
   },
   {
    "id": "ADD-202612210939",
    "title": "技术分析拥抱选股因子2026年11月更新量价因子的月度效应",
    "series": "",
    "institution": "东吴证券金融工程",
-   "authors": "高子剑",
+   "authors": [],
    "date": "2026-12-18",
    "type": "卖方深度研报",
    "factor_note": "14因子分月ICIR STR年化34.25% ICIR-1.71 29页。B级79分。",
@@ -20385,14 +20445,17 @@
     },
     "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
    },
-   "source_digest": "2026-12-21-券商研报"
+   "source_digest": "2026-12-21-券商研报",
+   "n_factors": 0
   },
   {
    "id": "ADD-202612221434",
    "title": "数量化专题之九十三：基于短周期价量特征的多因子选股体系",
    "series": "数量化专题93",
    "institution": "国泰君安证券金融工程",
-   "authors": "[\"国泰君安金融工程团队\"]",
+   "authors": [
+    "国泰君安金融工程团队"
+   ],
    "date": "2017-06-01",
    "type": "券商深度研报",
    "factor_note": "191 个短线价量因子的构造与单因子测试；本库收录 180 条（Alpha#001–180）",
@@ -20422,7 +20485,8 @@
    },
    "summary": "国泰君安数量化专题之九十三，给出 191 个基于短周期价量特征的 alpha 因子定义与单因子测试结果；本库据此收录 180 条，公式照抄原文，IC/ICIR 只在原文给出时填写。",
    "file": "国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf",
-   "file_published": "pdf/国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf"
+   "file_published": null,
+   "n_factors": 0
   },
   {
    "id": "ADD-202612221435",
@@ -20461,7 +20525,8 @@
     "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
    },
    "file": "WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf",
-   "file_published": "pdf/WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf"
+   "file_published": null,
+   "n_factors": 0
   },
   {
    "id": "ADD-202612221435",
@@ -20499,7 +20564,8 @@
     "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
    },
    "file": "ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf",
-   "file_published": "pdf/ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf"
+   "file_published": null,
+   "n_factors": 0
   },
   {
    "id": "P15",
@@ -20547,7 +20613,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "P17",
@@ -20596,7 +20663,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "P08",
@@ -20647,7 +20715,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "R04",
@@ -20751,7 +20820,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "P11",
@@ -20802,7 +20872,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Look_Ahead_Bias_and_Point_in_Time_Modeling_in_LLM_Based_Fina.pdf",
-   "file_published": "pdf/Look_Ahead_Bias_and_Point_in_Time_Modeling_in_LLM_Based_Fina.pdf"
+   "file_published": "pdf/Look_Ahead_Bias_and_Point_in_Time_Modeling_in_LLM_Based_Fina.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-10",
@@ -20855,7 +20926,8 @@
     "rank_basis": "其他来源（数据平台/期刊等），按基准 3 分计入",
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
-   }
+   },
+   "n_factors": 0
   },
   {
    "id": "P14",
@@ -20910,7 +20982,8 @@
    },
    "source_digest": "2026-12-09-高校论文",
    "file": "Profitability_Persistence_and_Accounting_Information_in_Chin.pdf",
-   "file_published": "pdf/Profitability_Persistence_and_Accounting_Information_in_Chin.pdf"
+   "file_published": "pdf/Profitability_Persistence_and_Accounting_Information_in_Chin.pdf",
+   "n_factors": 0
   },
   {
    "id": "EXT-03",
@@ -20962,7 +21035,8 @@
     "rank_basis": "其他持牌券商研究所",
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
-   }
+   },
+   "n_factors": 0
   },
   {
    "id": "P16",
@@ -21010,7 +21084,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "P12",
@@ -21061,7 +21136,8 @@
     "meets_standard": false,
     "note": "仅登记元数据（未取得原文）：可复现性只按公开摘要能核对的内容计分，上限 6 分"
    },
-   "source_digest": "2026-12-09-券商研报"
+   "source_digest": "2026-12-09-券商研报",
+   "n_factors": 0
   },
   {
    "id": "SRC-f5c96d90",
