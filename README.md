@@ -1,11 +1,11 @@
-# A股因子文献库 · 因子原文与 IC/ICIR 排名
+# A股因子来源库 · 原文、链接与 IC/ICIR
 
 站点：**https://hanming-c.github.io/factor-lit/**
 
-- 文献 **75** 篇；按收录标准分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、表格为图片 **7** 篇、背景资料 **21** 篇
+- 来源 **93** 条；分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、表格为图片 **7** 篇、背景资料 **21** 篇；另有仅链接/平台定义的来源条目，由 `src/sync_sources.py` 从因子字典自动同步。
 - 原文 PDF **61** 份，合计 **139.2 MB**（位于 `pdf/` 目录）
 - 因子测试可核对行数 **1798** 行
-- 生成时间：2026-12-22 14:35
+- 生成时间：2026-12-22 14:53
 
 ## 收录标准
 
@@ -50,6 +50,6 @@ python3 ~/Desktop/agentmatrix-research/scripts/lit/publish_library.py
 
 ## 统计
 
-按机构：华泰证券金融工程 41、西南证券金融工程 3、东吴证券金融工程 2、未核实（arXiv 无机构标注） 2、New York University 1、清华大学经济管理学院 1、香港中文大学商学院金融系 1、Journal of Financial Economics 1、海通证券金工 1、UC San Diego / CUHK / Washington University in St. Louis 1、NBER Working Paper 1、申万宏源金工 1、Humboldt-Universität zu Berlin / University of Copenhagen 1、Boston University 1、Indian Institute of Technology Guwahati 1、东方证券金工 1、西南大学学报（自然科学版） 1、Singapore Management University 1、浙江理工大学 / 西交利物浦大学 1、国泰君安证券金融工程 1、WorldQuant / arXiv 1、ICIFDE 2026（Atlantis Press） 1、University of Chicago, Booth School of Business 1、延世大学（Yonsei University）商学院 1、King's College London / University of Cambridge 1、华源证券金融工程 1、山东大学金融研究院 / 中国科学院大学 1、Tushare Pro 官方文档 1、浙商证券金工 1、Baylor University, Hankamer School of Business 1、Central Connecticut State University / University of Hartford / University of Idaho 1
+按机构：华泰证券金融工程 41、西南证券金融工程 3、东吴证券金融工程 2、未核实（arXiv 无机构标注） 2、New York University 1、清华大学经济管理学院 1、香港中文大学商学院金融系 1、Journal of Financial Economics 1、海通证券金工 1、UC San Diego / CUHK / Washington University in St. Louis 1、NBER Working Paper 1、申万宏源金工 1、Humboldt-Universität zu Berlin / University of Copenhagen 1、Boston University 1、Indian Institute of Technology Guwahati 1、东方证券金工 1、西南大学学报（自然科学版） 1、Singapore Management University 1、浙江理工大学 / 西交利物浦大学 1、国泰君安证券金融工程 1、WorldQuant / arXiv 1、ICIFDE 2026（Atlantis Press） 1、University of Chicago, Booth School of Business 1、延世大学（Yonsei University）商学院 1、King's College London / University of Cambridge 1、华源证券金融工程 1、山东大学金融研究院 / 中国科学院大学 1、Tushare Pro 官方文档 1、浙商证券金工 1、Baylor University, Hankamer School of Business 1、Central Connecticut State University / University of Hartford / University of Idaho 1、Microsoft Qlib 1、聚宽 JoinQuant 1、Pacific-Basin Finance Journal 2024, vol.85 1、Pacific-Basin Finance Journal 2026, vol.97 1、DEIS 2026（ACM） 1、Investment Analysts Journal 2026 1、CUHK & Hankuk Univ. of Foreign Studies 1、NBER Working Paper 35178 1、方正证券 2026-11-29 1、开源证券 2026-11-30 1、中金公司 2026-12-04 1、申万宏源 2026-12-04 1、国信证券 2026-12-06 1、华安证券 2026-12-10 1、通达信 1、MSCI Barra 1、RQData / Quant API 1、聚宽 / 掘金 1
 
 按可信度分级：A 20 篇、B 36 篇、C 9 篇、D 10 篇

@@ -52,7 +52,7 @@ def collect_pdfs(lib: dict) -> dict:
 HTML = """<!DOCTYPE html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>🐴 A股因子文献库 · 因子原文与 IC/ICIR 排名</title>
+<title>A股因子来源库 · 原文、链接与 IC/ICIR</title>
 <style>
  :root{--fg:#0f172a;--mut:#64748b;--bd:#e2e8f0;--card:#f8fafc;--acc:#4f46e5;--bg:#fff}
  *{box-sizing:border-box}
@@ -89,7 +89,7 @@ HTML = """<!DOCTYPE html>
  .std.warn{background:#fef3c7;color:#92400e}
  .empty{padding:28px;text-align:center;color:var(--mut)}
 </style></head><body>
-<h1>🐴 A股因子文献库 · 因子原文与 IC/ICIR 排名</h1>
+<h1>A股因子来源库 · 原文、链接与 IC/ICIR</h1>
 <div class="sub" id="sub"></div>
 <div style="margin:-6px 0 10px;font-size:12.5px">相关站点：<a href="https://hanming-c.github.io/factor-catalog/" target="_blank" rel="noopener">A股中低频因子库 · 因子目录（含原文出处）↗</a></div>
 <div class="rule" id="rule"></div>
@@ -109,7 +109,14 @@ const E=D.entries;
 function esc(s){return String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));}
 function fmt(v,n){ if(v===null||v===undefined||v==='')return '—';
   const x=Number(v); return isNaN(x)? esc(v) : (Math.abs(x)<1? x.toFixed(n??4): x.toFixed(n??3)); }
-let sortKey='score', sortDir=1;
+function stdBadge(e){
+  const st=e.std_state||'none';
+  const m={ic:['✅','已符合：有 IC/ICIR 表'],test:['🟦','有结果表（非 IC 口径）'],image:['🟧','表格为图片'],
+           degraded:['🟨','解析降级'],none:['⬜','背景资料'],link:['🔗','来源收录（仅链接/平台）']};
+  const v=m[st]||m.none;
+  return `<span title="${esc(v[1])}">${v[0]} ${esc(v[1])}</span>`;
+}
+let sortKey='score', sortDir=-1;
 
 function initFilters(){
   const uniq=k=>[...new Set(E.map(e=>e[k]).filter(Boolean))].sort();
@@ -135,7 +142,7 @@ function rows(){
   const k=sortKey;
   r.sort((a,b)=>{
     let x,y;
-    if(k==='score'){x=a.credibility.score;y=b.credibility.score;}
+    if(k==='score'){const sa=a.credibility&&a.credibility.score, sb=b.credibility&&b.credibility.score;x=(sa==null?-1:sa);y=(sb==null?-1:sb);}
     else if(k==='date'){x=a.date||'';y=b.date||'';}
     else if(k==='factors'){x=a.factor_rows||0;y=b.factor_rows||0;}
     else if(k==='pages'){x=a.pages||0;y=b.pages||0;}
@@ -151,7 +158,7 @@ function render(){
   const nTest=E.filter(e=>e.std_state==='test').length, nImg=E.filter(e=>e.std_state==='image').length,
         nDeg=E.filter(e=>e.std_state==='degraded').length;
   document.getElementById('sub').innerHTML=
-    `共 <b>${E.length}</b> 篇文献 · 含 IC 测试表 <b>${nIC}</b> 篇 · 含 IC/ICIR 表 <b>${nICIR}</b> 篇 · 符合收录标准（有 IC/ICIR 表）<b>${nStd}</b> 篇 · 仅有结果表（非 IC 口径）<b>${nTest}</b> 篇 · 表格为图片 <b>${nImg}</b> 篇 · 解析降级 <b>${nDeg}</b> 篇 · 原始 PDF 可直接打开 · 生成于 ${esc(D.generated_at)}`;
+    `共 <b>${E.length}</b> 篇文献 · 含 IC 测试表 <b>${nIC}</b> 篇 · 含 IC/ICIR 表 <b>${nICIR}</b> 篇 · 符合收录标准（有 IC/ICIR 表）<b>${nStd}</b> 篇 · 仅有结果表（非 IC 口径）<b>${nTest}</b> 篇 · 表格为图片 <b>${nImg}</b> 篇 · 解析降级 <b>${nDeg}</b> 篇 · 仅有链接/平台定义 <b>${E.filter(e=>e.std_state==='link').length}</b> 条 · 原始 PDF 可直接打开 · 生成于 ${esc(D.generated_at)}`;
   const w=D.weights, pc=k=>Math.round(w[k]*100);
   document.getElementById('rule').innerHTML=
     `<b>可信度加权</b>（满分 100）= 机构层级 ${pc('institution')}% + 学术/产业声望 ${pc('reputation')}% + `+
@@ -177,14 +184,14 @@ function render(){
       <td><b>${esc(e.title)}</b>${e.series?`<div style="color:#64748b;font-size:11.5px">${esc(e.series)}</div>`:''}</td>
       <td class="mono" style="font-size:11.5px">${esc(e.institution)}</td>
       <td class="num">${esc(e.date||'—')}</td>
-      <td style="font-size:11.5px">${esc(e.type)}</td>
+      <td style="font-size:11.5px">${esc(e.type)}${e.n_factors?`<div style="color:#64748b;font-size:11px">引用 ${e.n_factors} 条因子</div>`:''}${e.link_status?`<div style="color:#94a3b8;font-size:10.5px">${esc(e.link_status)}</div>`:''}</td>
       <td class="num">${e.pages||'—'}</td>
       <td class="num">${e.factor_rows||0}</td>
       <td style="font-size:11.5px">${icinfo}</td>
       <td style="font-size:11.5px">${stdBadge(e)}</td>
-      <td class="num"><span class="grade g${g}">${g}</span> <span class="score">${e.credibility.score.toFixed(1)}</span></td>
+      <td class="num"><span class="grade g${g}">${g}</span> <span class="score">${e.credibility.score==null?'—':e.credibility.score.toFixed(1)}</span></td>
       <td>${e.file_published? `<a href="${encodeURI(e.file_published)}" download onclick="event.stopPropagation()">PDF</a>`:'—'}</td></tr>`;
-    const comp=e.credibility.components;
+    const comp=(e.credibility&&e.credibility.components)||{};
     const compTxt=Object.keys(comp).map(k=>`${({institution:'机构',reputation:'声望',reproducibilty:'可复现',transparency:'透明度',influence:'影响力'})[k]} ${comp[k]}`).join(' · ');
     let tabs='';
     (e.ic_tables||[]).slice(0,3).forEach(t=>{
@@ -199,8 +206,8 @@ function render(){
       <dt>系列/编号</dt><dd>${esc(e.series||'—')}</dd>
       <dt>作者/机构</dt><dd>${esc((e.authors||[]).join('、')||'—')}　·　${esc(e.institution)}</dd>
       <dt>发布日期</dt><dd>${esc(e.date||'—')}</dd>
-      <dt>收录标准</dt><dd>${({ic:'✅ 符合：含 IC / ICIR 测试表',test:'🟦 有结果表但非 IC/ICIR 口径（分层/回测/回归类）',image:'🟧 测试表以图片形式嵌入 PDF，数值需人工核对原文',degraded:'🟨 解析降级：文本层含 IC 数值但未能结构化',none:'⬜ 背景资料：无因子测试表'})[e.std_state||'none']}</dd>
-      <dt>可信度</dt><dd><span class="grade g${g}">${g}</span> <b>${e.credibility.score.toFixed(1)}</b> / 100　（${compTxt}）</dd>
+      <dt>收录标准</dt><dd>${({ic:'✅ 符合：含 IC / ICIR 测试表',test:'🟦 有结果表但非 IC/ICIR 口径（分层/回测/回归类）',image:'🟧 测试表以图片形式嵌入 PDF，数值需人工核对原文',degraded:'🟨 解析降级：文本层含 IC 数值但未能结构化',none:'⬜ 背景资料：无因子测试表',link:'🔗 来源收录：因子库引用，只有链接或平台定义（无全文）'})[e.std_state||'none']}</dd>
+      <dt>可信度</dt><dd><span class="grade g${g}">${g}</span> <b>${e.credibility.score==null?'—':e.credibility.score.toFixed(1)}</b> / 100　（${compTxt}）</dd>
       <dt>内容介绍</dt><dd>${esc(e.summary||'—')}</dd>
       <dt>文献定位</dt><dd>${esc(e.factor_note||'—')}</dd>
       <dt>可核对结果</dt><dd>因子测试行数 ${e.factor_rows||0}；IC 表 ${e.n_ic_tables||0} 个；IC/ICIR 表 ${e.n_icir_tables||0} 个；总表 ${e.n_tables||0} 个</dd>
@@ -223,11 +230,11 @@ render();
 """
 
 
-README_T = """# A股因子文献库 · 因子原文与 IC/ICIR 排名
+README_T = """# A股因子来源库 · 原文、链接与 IC/ICIR
 
 站点：**https://hanming-c.github.io/factor-lit/**
 
-- 文献 **{n}** 篇；按收录标准分档：符合（有 IC/ICIR 表）**{nic}** 篇、有结果表但非 IC 口径 **{ntest}** 篇、表格为图片 **{nimg}** 篇、背景资料 **{nbg}** 篇
+- 来源 **{n}** 条；分档：符合（有 IC/ICIR 表）**{nic}** 篇、有结果表但非 IC 口径 **{ntest}** 篇、表格为图片 **{nimg}** 篇、背景资料 **{nbg}** 篇；另有仅链接/平台定义的来源条目，由 `src/sync_sources.py` 从因子字典自动同步。
 - 原文 PDF **{npdf}** 份，合计 **{mb:.1f} MB**（位于 `pdf/` 目录）
 - 因子测试可核对行数 **{rows}** 行
 - 生成时间：{gen}
@@ -296,7 +303,7 @@ def write_readme(lib: dict) -> Path:
         nimg=sum(1 for e in E if e["std_state"] == "image"),
         nbg=sum(1 for e in E if e["std_state"] == "none"),
         npdf=sum(1 for e in E if e.get("file_published")),
-        mb=sum(e.get("size", 0) for e in E) / 1024 / 1024,
+        mb=sum((e.get("size") or 0) for e in E) / 1024 / 1024,
         rows=sum(e.get("factor_rows", 0) for e in E),
         gen=lib["generated_at"],
         w0=round(w["institution"] * 100), w1=round(w["reputation"] * 100),
@@ -310,8 +317,32 @@ def write_readme(lib: dict) -> Path:
     return p
 
 
+def _as_list(v):
+    """把历史上存成字符串的 list 字段（authors / ic_tables）还原成真正的列表。"""
+    if isinstance(v, list):
+        return v
+    if isinstance(v, str) and v.strip().startswith("["):
+        try:
+            import ast
+            x = ast.literal_eval(v)
+            return x if isinstance(x, list) else []
+        except Exception:
+            return []
+    return []
+
+
+def _normalize(lib: dict) -> None:
+    for e in lib.get("entries", []):
+        e["authors"] = _as_list(e.get("authors"))
+        e["ic_tables"] = _as_list(e.get("ic_tables"))
+        if not isinstance(e.get("credibility"), dict):
+            e["credibility"] = {"score": None, "grade": "—", "components": {}}
+        e["n_factors"] = e.get("n_factors") or 0
+
+
 def main() -> None:
     lib = json.loads((DATA / "literature.json").read_text(encoding="utf-8"))
+    _normalize(lib)
     mapping = collect_pdfs(lib)
     lib["generated_at"] = datetime.now().strftime("%Y-%m-%d %H:%M")
     (DATA / "literature_bundle.json").write_text(
