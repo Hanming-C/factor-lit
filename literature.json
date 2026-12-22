@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21 09:39",
+ "generated_at": "2026-12-22 14:35",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "institution": 0.3,
@@ -20386,6 +20386,120 @@
     "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
    },
    "source_digest": "2026-12-21-券商研报"
+  },
+  {
+   "id": "ADD-202612221434",
+   "title": "数量化专题之九十三：基于短周期价量特征的多因子选股体系",
+   "series": "数量化专题93",
+   "institution": "国泰君安证券金融工程",
+   "authors": "[\"国泰君安金融工程团队\"]",
+   "date": "2017-06-01",
+   "type": "券商深度研报",
+   "factor_note": "191 个短线价量因子的构造与单因子测试；本库收录 180 条（Alpha#001–180）",
+   "url": "https://guorn.com/static/upload/file/3/134065454575605.pdf",
+   "pages": 32,
+   "sha256": "863f62c2e23bd87d",
+   "size": 2024514,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "summary": "国泰君安数量化专题之九十三，给出 191 个基于短周期价量特征的 alpha 因子定义与单因子测试结果；本库据此收录 180 条，公式照抄原文，IC/ICIR 只在原文给出时填写。",
+   "file": "国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf",
+   "file_published": "pdf/国泰君安_数量化专题93_短周期价量特征多因子选股体系_20170601.pdf"
+  },
+  {
+   "id": "ADD-202612221435",
+   "title": "101 Formulaic Alphas",
+   "series": "",
+   "institution": "WorldQuant / arXiv",
+   "authors": [
+    "Kakushadze",
+    " Z."
+   ],
+   "date": "2016-01-01",
+   "type": "学术论文（preprint）",
+   "factor_note": "101 个公式化 alpha 的定义；本库收录 94 条 + 华泰 A股 测试合并 7 条",
+   "url": "https://arxiv.org/abs/1601.00991",
+   "pages": 22,
+   "sha256": "1f9c21afe32dcb3e",
+   "size": 244416,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+   },
+   "file": "WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf",
+   "file_published": "pdf/WorldQuant_Kakushadze_101_Formulaic_Alphas_20160101.pdf"
+  },
+  {
+   "id": "ADD-202612221435",
+   "title": "Investor Factors in the Chinese A-Share Market",
+   "series": "",
+   "institution": "ICIFDE 2026（Atlantis Press）",
+   "authors": [
+    "ICIFDE 2026 会议论文"
+   ],
+   "date": "2026-01-01",
+   "type": "学术论文（会议）",
+   "factor_note": "投资者行为类因子（本库 1 条来源）",
+   "url": "https://www.atlantis-press.com/article/126028794.pdf",
+   "pages": 19,
+   "sha256": "3c2164cdef3b8ab0",
+   "size": 974090,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 57.2,
+    "grade": "C",
+    "meets_standard": false,
+    "components": {
+     "institution": 6.0,
+     "reputation": 6.5,
+     "reproducibilty": 4.0,
+     "transparency": 6.0,
+     "influence": 6.0
+    },
+    "note": "学术资产定价范式不给 IC/ICIR 口径：以因子构造与溢价估计为准，不计入 IC/ICIR 排名"
+   },
+   "file": "ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf",
+   "file_published": "pdf/ICIFDE2026_Investor_Factors_China_A_Share_PCA_Institutional_Holdings.pdf"
   },
   {
    "id": "P15",
