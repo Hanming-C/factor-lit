@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Build the factor literature library: metadata + credibility weighting + site data.
 
-Standard reference (老师指定): 【华泰金工】多因子11：华泰单因子测试之海量技术因子20190521.pdf
+Standard reference (本库自选的标准样例): 【华泰金工】多因子11：华泰单因子测试之海量技术因子20190521.pdf
 -> every entry must carry a concrete 因子介绍 and IC / IC_IR rankings, not a bare factor list.
 
-Credibility score (0-100) = weighted sum of five 0-10 components:
+Credibility score (0-100) = weighted sum of five 0-10 components (本库自定的近似口径；
+docs/因子文献筛选与可信度加权规范.md 写的 60% 可复现 + 40% 排名是目标口径，缺机构排名表前不启用):
     institution      30%  机构层级（头部券商金工/顶刊/NBER/世界前100高校 …
     reputation       25%  学术与产业声望（被引用、执业资质、是否被后续研报沿用）
     reproducibilty   20%  可复现性（是否给出完整 IC/ICIR/分层/多空收益等可核对结果）
