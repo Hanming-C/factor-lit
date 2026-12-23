@@ -4,13 +4,12 @@
 Standard reference (本库自选的标准样例): 【华泰金工】多因子11：华泰单因子测试之海量技术因子20190521.pdf
 -> every entry must carry a concrete 因子介绍 and IC / IC_IR rankings, not a bare factor list.
 
-Credibility score (0-100) = weighted sum of five 0-10 components (本库自定的近似口径；
-docs/因子文献筛选与可信度加权规范.md 写的 60% 可复现 + 40% 排名是目标口径，缺机构排名表前不启用):
-    institution      30%  机构层级（头部券商金工/顶刊/NBER/世界前100高校 …
-    reputation       25%  学术与产业声望（被引用、执业资质、是否被后续研报沿用）
-    reproducibilty   20%  可复现性（是否给出完整 IC/ICIR/分层/多空收益等可核对结果）
-    transparency     15%  方法透明度（因子公式、数据口径、样本期、成本假设是否披露）
-    influence        10%  影响力（被谁引用、是否进入公开因子库/教学材料）
+Credibility score (0-100) = 10 × (可复现性 60% + 排名项 40%)，只有这两个维度：
+    可复现性（0-10）  按规范 2.1 的六项清单逐条判定（公式/数据口径/样本期/IC-ICIR/分层多空/成本）
+    排名项  （0-10）  取 data/rank_table.json（券商看新财富金融工程前五，高校按 QS 区间，期刊按档位）；
+                      表里没有的机构记 0（不猜测）  # 文件：factor-lit/rank_table.json
+    封顶：无 IC/ICIR 数值 → 等级最高 B；未取得原文 PDF → 可复现性按上限 6 分
+打分实现以 src/score_two_dims.py 为准（它把每项判定证据一起写进条目）
 
 Outputs:  ~/Desktop/factor-lit/data/literature.json
 """
@@ -102,8 +101,7 @@ EXTERNAL = [
 
 _CACHE: dict = {}
 
-WEIGHTS = {"institution": 0.30, "reputation": 0.25, "reproducibilty": 0.20,
-           "transparency": 0.15, "influence": 0.10}
+WEIGHTS = {"reproducibilty": 0.60, "rank": 0.40}   # 只有两维，见 score_two_dims.py
 
 
 NOISE = re.compile(r"执业证书|研究员|联系人|相关研究|^《|^\d+\.\s*《|证券研究报告|金工研究|深度研究|请务必阅读")
@@ -332,8 +330,22 @@ def _no_ic_note(rec: dict) -> str:
     return "无 IC/ICIR 测试表：按收录标准仅作背景资料"
 
 
+def _rank_of(rec: dict) -> float:
+    """排名项 0-10：只查 rank_table.json，查不到记 0（不猜测）。"""
+    try:
+        tbl = json.loads((WORK / "rank_table.json").read_text(encoding="utf-8"))
+    except Exception:
+        return 0.0
+    inst = (rec.get("institution") or "").strip()
+    if inst in tbl:
+        return float(tbl[inst]["rank"])
+    hits = [(len(k), v) for k, v in tbl.items() if k and k in inst]
+    return float(max(hits)[1]["rank"]) if hits else 0.0
+
+
 def score(rec: dict) -> dict:
-    comp = rec["_comp"]
+    comp = dict(rec["_comp"])
+    comp["rank"] = _rank_of(rec)          # 排名项来自档位表，不再用机构/声望/影响力近似
     total = sum(comp[k] * WEIGHTS[k] for k in WEIGHTS) * 10
     total = round(min(100.0, total), 1)
     grade = "A" if total >= 80 else "B" if total >= 65 else "C" if total >= 45 else "D"

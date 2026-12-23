@@ -1,0 +1,296 @@
+{
+ "华泰证券金融工程": {
+  "rank": 9.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "New York University": {
+  "rank": 9.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "清华大学经济管理学院": {
+  "rank": 10.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "香港中文大学商学院金融系": {
+  "rank": 10.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Journal of Financial Economics": {
+  "rank": 10.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "ABS 4*／金融顶刊（沿用存量档位）"
+ },
+ "海通证券金工": {
+  "rank": 9.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "UC San Diego / CUHK / Washington University in St. Louis": {
+  "rank": 9.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "NBER Working Paper": {
+  "rank": 9.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "申万宏源金工": {
+  "rank": 8.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Humboldt-Universität zu Berlin / University of Copenhagen": {
+  "rank": 9.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Boston University": {
+  "rank": 9.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Indian Institute of Technology Guwahati": {
+  "rank": 6.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "东方证券金工": {
+  "rank": 7.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "西南大学学报（自然科学版）": {
+  "rank": 6.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "东吴证券金融工程": {
+  "rank": 7.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "西南证券金融工程": {
+  "rank": 7.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Singapore Management University": {
+  "rank": 6.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "浙江理工大学 / 西交利物浦大学": {
+  "rank": 4.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "University of Chicago, Booth School of Business": {
+  "rank": 10.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "延世大学（Yonsei University）商学院": {
+  "rank": 9.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "King's College London / University of Cambridge": {
+  "rank": 10.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "华源证券金融工程": {
+  "rank": 6.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "山东大学金融研究院 / 中国科学院大学": {
+  "rank": 7.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "未核实（arXiv 无机构标注）": {
+  "rank": 0.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Tushare Pro 官方文档": {
+  "rank": 3.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "浙商证券金工": {
+  "rank": 6.5,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Baylor University, Hankamer School of Business": {
+  "rank": 4.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "Central Connecticut State University / University of Hartford / University of Idaho": {
+  "rank": 4.0,
+  "source": "存量档位（本库 2026-12 版）",
+  "alt": []
+ },
+ "兴业证券": {
+  "rank": 10.0,
+  "source": "新财富第23届（2025）金融工程前五",
+  "rank_basis": "新财富第23届（2025）金融工程第1名"
+ },
+ "国盛证券": {
+  "rank": 9.5,
+  "source": "新财富第23届（2025）金融工程前五",
+  "rank_basis": "新财富第23届（2025）金融工程第2名"
+ },
+ "长江证券": {
+  "rank": 9.5,
+  "source": "新财富第23届（2025）金融工程前五",
+  "rank_basis": "新财富第23届（2025）金融工程第3名"
+ },
+ "国信证券": {
+  "rank": 9.0,
+  "source": "新财富第23届（2025）金融工程前五",
+  "rank_basis": "新财富第23届（2025）金融工程第4名（张欣慰/张宇团队）"
+ },
+ "招商证券": {
+  "rank": 9.0,
+  "source": "新财富第23届（2025）金融工程前五",
+  "rank_basis": "新财富第23届（2025）金融工程第5名（任瞳团队）"
+ },
+ "国泰君安证券金融工程": {
+  "rank": 9.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "存量机构档位（头部券商金工，与华泰 9.5／海通 9.0 同档）"
+ },
+ "中金公司": {
+  "rank": 9.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "存量机构档位（中金公司 9.0）"
+ },
+ "中信证券研究部": {
+  "rank": 9.0,
+  "source": "机构档位表（2026-12 版，与存量同级）"
+ },
+ "方正证券金工": {
+  "rank": 7.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "存量机构档位（方正证券金工 7.0）"
+ },
+ "Review of Financial Studies": {
+  "rank": 10.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "ABS 4*／金融顶刊（沿用存量档位）"
+ },
+ "Pacific-Basin Finance Journal": {
+  "rank": 7.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "ABS 3／SSCI Q1 亚太金融（期刊档位 7）"
+ },
+ "Investment Analysts Journal": {
+  "rank": 6.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "SSCI Q2（期刊档位 6）"
+ },
+ "Financial Economics Research": {
+  "rank": 5.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "新刊／无分区记录（期刊档位 5）"
+ },
+ "DEIS 2026（ACM）": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "会议论文，无公开院校/机构排名"
+ },
+ "ICIFDE 2026（Atlantis Press）": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "会议论文，无公开院校/机构排名"
+ },
+ "WorldQuant / arXiv": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "工业界论文，无院校排名亦非持牌券商"
+ },
+ "arXiv:2611.25732，2026-11-19": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "arXiv 预印本，机构无法核实"
+ },
+ "arXiv:2606.12843，2026-07-20": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "arXiv 预印本，机构无法核实"
+ },
+ "Microsoft Qlib": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "平台/开源项目，无排名"
+ },
+ "聚宽 JoinQuant": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "平台/开源项目，无排名"
+ },
+ "聚宽 / 掘金": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "平台/开源项目，无排名"
+ },
+ "通达信": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "平台/软件商，无排名"
+ },
+ "MSCI Barra": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "数据/模型供应商，无排名"
+ },
+ "RQData / Quant API": {
+  "rank": 0.0,
+  "source": "无公开排名（记 0）",
+  "rank_basis": "数据平台，无排名"
+ },
+ "开源证券": {
+  "rank": 3.5,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "持牌券商研究团队，未进新财富金融工程前五（档位 3.5）"
+ },
+ "华安证券": {
+  "rank": 3.5,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "持牌券商研究团队，未进新财富金融工程前五（档位 3.5）"
+ },
+ "方正证券": {
+  "rank": 7.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "存量机构档位（方正证券金工 7.0）"
+ },
+ "申万宏源": {
+  "rank": 8.5,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "沿用「申万宏源金工」存量档位 8.5"
+ },
+ "CUHK": {
+  "rank": 10.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "沿用「香港中文大学商学院金融系」存量档位 10.0"
+ },
+ "中国科学技术大学": {
+  "rank": 8.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "QS 101–300 档位（本库核定）"
+ },
+ "哈尔滨工业大学": {
+  "rank": 8.0,
+  "source": "机构档位表（2026-12 版）",
+  "rank_basis": "QS 101–300 档位（本库核定）"
+ }
+}
