@@ -60,25 +60,52 @@ def org_of(inst: str) -> str:
 
 
 def text_of(entry: dict, cache: dict) -> str:
-    """取原文文本：先用缓存；缓存没有就从 PDF 现抽（raw / raw/external / pdf 三处找）。"""
+    """取原文文本：① 缓存 ② PDF 现抽（raw / raw/external / pdf） ③ 没有 PDF 时抓网页正文（摘要页）。"""
     f = (entry.get("file") or "").strip()
-    if not f:
+    if f:
+        for k, v in cache.items():
+            if k.split("|")[0] == f:
+                return v or ""
+        for d in (WORK / "raw", WORK / "raw" / "external", WORK / "pdf"):
+            p = d / f
+            if p.exists():
+                try:
+                    import pymupdf
+                    with pymupdf.open(p) as doc:
+                        txt = "\n".join(page.get_text() for page in doc)
+                    cache[f"{f}|{p.stat().st_size}|{int(p.stat().st_mtime)}"] = txt
+                    return txt
+                except Exception:
+                    break
+    url = (entry.get("url") or "").strip()
+    if not url.startswith("http"):
         return ""
-    for k, v in cache.items():
-        if k.split("|")[0] == f:
-            return v or ""
-    for d in (WORK / "raw", WORK / "raw" / "external", WORK / "pdf"):
-        p = d / f
-        if p.exists():
+    cache_path = WORK / "data" / "web_cache.json"
+    store = json.loads(cache_path.read_text(encoding="utf-8")) if cache_path.exists() else {}
+    if url in store:
+        return store[url]
+    try:
+        import urllib.request
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+        raw = urllib.request.urlopen(req, timeout=25).read()
+        html = ""
+        for enc in ("gb18030", "utf-8"):
             try:
-                import fitz          # PyMuPDF
-                with fitz.open(p) as doc:
-                    txt = "\n".join(page.get_text() for page in doc)
-                cache[f"{f}|{p.stat().st_size}|{int(p.stat().st_mtime)}"] = txt
-                return txt
+                html = raw.decode(enc)
+                break
             except Exception:
-                return ""
-    return ""
+                continue
+        if not html:
+            html = raw.decode("utf-8", "ignore")
+        txt = re.sub(r"(?is)<script.*?</script>|<style.*?</style>", " ", html)
+        txt = re.sub(r"(?s)<[^>]+>", " ", txt)
+        txt = re.sub(r"\s+", " ", txt)
+        store[url] = txt
+        cache_path.parent.mkdir(parents=True, exist_ok=True)
+        cache_path.write_text(json.dumps(store, ensure_ascii=False), encoding="utf-8")
+        return txt
+    except Exception:
+        return ""
 
 
 def repro_items(entry: dict, text: str) -> tuple[float, dict]:
@@ -90,6 +117,7 @@ def repro_items(entry: dict, text: str) -> tuple[float, dict]:
                        "命中": bool(hit), "证据": (ev or "")[:120]}
 
     has_pdf = bool(entry.get("file"))
+    has_text = bool(text.strip())
     # ① 公式 / 构造
     m = RE_FORMULA.search(text) or RE_FORMULA_MATH2.search(text)
     hit = bool((RE_FORMULA.search(text) and RE_FORMULA_MATH.search(text))
@@ -125,10 +153,13 @@ def repro_items(entry: dict, text: str) -> tuple[float, dict]:
     add("交易成本", 1.0, bool(m), text[max(0, m.start() - 10): m.start() + 40].replace("\n", " ") if m else "")
 
     total = sum(v["得分"] for v in items.values())
-    if not has_pdf:                        # 未取得原文：按规范 2.4「无原文封顶 6 分」
-        total = 6.0
-        items = {"_封顶": {"说明": "未取得原文 PDF（仅有链接/平台定义或订阅墙），可复现性按上限 6 分计，无法逐项核对",
-                          "得分": 6.0, "满分": 10.0, "命中": None, "证据": ""}}
+    if not has_text:                       # 既无 PDF 也无网页正文：按规范 2.4「无原文封顶 6 分」
+        total = min(total, 6.0) if total else 6.0
+        items = {"_封顶": {"说明": "未取得原文（无 PDF、网页也取不到正文），可复现性按上限 6 分计，无法逐项核对",
+                          "得分": round(total, 1), "满分": 10.0, "命中": None, "证据": ""}}
+    elif not has_pdf:
+        items["_来源"] = {"说明": "依据研报摘要页正文判定（无 PDF 原件）", "得分": None, "满分": None,
+                        "命中": None, "证据": ""}
     return round(total, 1), items
 
 
