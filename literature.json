@@ -1,12 +1,9 @@
 {
- "generated_at": "2026-12-23 16:48",
+ "generated_at": "2026-12-23 16:50",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
-  "institution": 0.3,
-  "reputation": 0.25,
-  "reproducibilty": 0.2,
-  "transparency": 0.15,
-  "influence": 0.1
+  "reproducibilty": 0.6,
+  "rank": 0.4
  },
  "entries": [
   {
@@ -2707,12 +2704,6 @@
      "n_cols": 8
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 1,
-    "交易成本": 1,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 6 个，其中 IC/ICIR 表 2 个，可核对因子行 175 行；主表「101 技术因子在不同因子处理方式、不同调仓周期下 IC_IR（非年化）值（全回测期，按每行最大值排序取」；另有测试类表 18 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -4011,12 +4002,6 @@
      "n_cols": 8
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 10 个，其中 IC/ICIR 表 4 个，可核对因子行 255 行；主表「最大化 IC_IR 复合因子（样本）在全 A 股内回归法、IC 值分析结果汇总（行业中性、市值中性）」；另有测试类表 22 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -4607,12 +4592,6 @@
      "n_cols": 13
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 1,
-    "交易成本": 1,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 3 个，可核对因子行 27 行；另有测试类表 2 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -5063,12 +5042,6 @@
      "n_cols": 17
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 2 个，可核对因子行 27 行；另有测试类表 9 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -5191,12 +5164,6 @@
      "n_cols": 4
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 1 个，可核对因子行 3 行；另有测试类表 2 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -5353,12 +5320,6 @@
      "n_cols": 4
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 2 个，可核对因子行 6 行；另有测试类表 4 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -5691,12 +5652,6 @@
      "n_cols": 8
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 1,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 2 个，可核对因子行 18 行；另有测试类表 5 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -8227,12 +8182,6 @@
      "n_cols": 9
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 1,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 6 个，可核对因子行 179 行；另有测试类表 30 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -8893,12 +8842,6 @@
      "n_cols": 9
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 1,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 14 个，可核对因子行 99 行；另有测试类表 32 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -9536,12 +9479,6 @@
      "n_cols": 21
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 10 个，可核对因子行 112 行；另有测试类表 23 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -9676,12 +9613,6 @@
      "n_cols": 10
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 1 个，可核对因子行 3 行；另有测试类表 2 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -11626,12 +11557,6 @@
      "n_cols": 8
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 9 个，可核对因子行 242 行；另有测试类表 34 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -13097,12 +13022,6 @@
      "n_cols": 6
     }
    ],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 7 个，可核对因子行 130 行；另有测试类表 1 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -13474,12 +13393,6 @@
      "n_cols": 6
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 4 个，可核对因子行 23 行；另有测试类表 12 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -13622,12 +13535,6 @@
      "n_cols": 7
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 1 个，可核对因子行 4 行；另有测试类表 4 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -13823,12 +13730,6 @@
      "n_cols": 6
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 1 个，可核对因子行 10 行；另有测试类表 11 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -16688,12 +16589,6 @@
      "n_cols": 8
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 10 个，可核对因子行 300 行；另有测试类表 25 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -17408,12 +17303,6 @@
      "n_cols": 9
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 4 个，可核对因子行 50 行；另有测试类表 34 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -18446,12 +18335,6 @@
      "n_cols": 9
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 8 个，可核对因子行 122 行；另有测试类表 42 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -18661,12 +18544,6 @@
      "n_cols": 4
     }
    ],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 2 个，可核对因子行 13 行；另有测试类表 6 个",
    "meets_standard": true,
    "std_state": "ic",
@@ -18836,12 +18713,6 @@
    "images": 24,
    "image_pages": 23,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
    "meets_standard": false,
    "std_state": "none",
@@ -18927,12 +18798,6 @@
    "images": 33,
    "image_pages": 25,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -19020,12 +18885,6 @@
    "images": 39,
    "image_pages": 25,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 2 个",
    "meets_standard": false,
    "std_state": "test",
@@ -19114,12 +18973,6 @@
    "images": 25,
    "image_pages": 24,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 6 个",
    "meets_standard": true,
    "std_state": "test",
@@ -19361,13 +19214,6 @@
    "file": "[6]FamaFrench2015-FiveFactor.pdf",
    "url": "https://tevgeniou.github.io/EquityRiskFactors/bibliography/FiveFactor.pdf",
    "factor_note": "市场/规模/价值/盈利/投资五因子；给出因子构造与溢价估计，无 IC/ICIR 口径",
-   "overrides": {
-    "institution": 10.0,
-    "reputation": 10.0,
-    "reproducibilty": 7.0,
-    "transparency": 9.0,
-    "influence": 10.0
-   },
    "pages": 22,
    "sha256": "5712e97e9d458b80",
    "ic_tables": [],
@@ -19449,12 +19295,6 @@
    "file": "[9]海通证券-选股因子系列98.pdf",
    "url": "https://www.htsec.com/jfimg/colimg/upload/20240710/1720588848500078657.pdf",
    "factor_note": "选股因子系列，含因子 IC/ICIR 与分层测试结果",
-   "overrides": {
-    "institution": 9.0,
-    "reputation": 7.5,
-    "reproducibilty": 7.0,
-    "influence": 6.5
-   },
    "pages": 18,
    "sha256": "be23762304c1a582",
    "ic_tables": [],
@@ -19639,12 +19479,6 @@
    "images": 37,
    "image_pages": 32,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 17 个",
    "meets_standard": true,
    "std_state": "test",
@@ -19733,12 +19567,6 @@
    "images": 38,
    "image_pages": 25,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
    "meets_standard": false,
    "std_state": "none",
@@ -19826,12 +19654,6 @@
    "images": 27,
    "image_pages": 23,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
    "meets_standard": false,
    "std_state": "none",
@@ -19919,12 +19741,6 @@
    "images": 35,
    "image_pages": 17,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 1,
-    "交易成本": 1,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -20013,12 +19829,6 @@
    "images": 45,
    "image_pages": 32,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 1 个",
    "meets_standard": false,
    "std_state": "none",
@@ -20104,12 +19914,6 @@
    "images": 32,
    "image_pages": 23,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行",
    "meets_standard": false,
    "std_state": "none",
@@ -20197,12 +20001,6 @@
    "images": 103,
    "image_pages": 48,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -20290,12 +20088,6 @@
    "images": 111,
    "image_pages": 52,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 1,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -20384,12 +20176,6 @@
    "images": 59,
    "image_pages": 33,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 1
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行",
    "meets_standard": false,
    "std_state": "none",
@@ -20477,12 +20263,6 @@
    "images": 37,
    "image_pages": 26,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 1,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行",
    "meets_standard": false,
    "std_state": "none",
@@ -20570,12 +20350,6 @@
    "images": 49,
    "image_pages": 21,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行",
    "meets_standard": false,
    "std_state": "none",
@@ -20664,12 +20438,6 @@
    "images": 38,
    "image_pages": 24,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行",
    "meets_standard": false,
    "std_state": "none",
@@ -20757,12 +20525,6 @@
    "images": 36,
    "image_pages": 18,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -20851,12 +20613,6 @@
    "images": 28,
    "image_pages": 27,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -20945,12 +20701,6 @@
    "images": 24,
    "image_pages": 18,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；该 PDF 的测试表为图片，未提取到数值（需人工核对原文）",
    "meets_standard": false,
    "std_state": "image",
@@ -21026,13 +20776,6 @@
    "file": "[7]HouXueZhang-NBERw18435.pdf",
    "url": "https://www.nber.org/system/files/working_papers/w18435/w18435.pdf",
    "factor_note": "q-factor 模型（市场/规模/投资/盈利）；对 80+ 异象做系统复核（原文 PDF 为 RFS 2015 正式版）",
-   "overrides": {
-    "institution": 9.5,
-    "reputation": 9.5,
-    "reproducibilty": 7.5,
-    "transparency": 9.0,
-    "influence": 9.5
-   },
    "pages": 56,
    "sha256": "b366b3cccbb4a85d",
    "ic_tables": [],
@@ -21114,12 +20857,6 @@
    "file": "[5]申万宏源-中美股市风格共振.pdf",
    "url": "https://pdf.dfcfw.com/pdf/H3_AP202106231499484409_1.pdf",
    "factor_note": "风格因子周度表现与 IC 跟踪；因子罗列为主，测试口径为周度风格组合",
-   "overrides": {
-    "institution": 8.5,
-    "reputation": 6.5,
-    "reproducibilty": 4.5,
-    "influence": 6.0
-   },
    "pages": 14,
    "sha256": "5f9fc60f818a660e",
    "ic_tables": [],
@@ -21465,12 +21202,6 @@
    "images": 26,
    "image_pages": 22,
    "ic_tables": [],
-   "transparency_hits": {
-    "因子公式": 0,
-    "样本期": 0,
-    "交易成本": 0,
-    "中性化": 0
-   },
    "factor_note": "单因子测试：IC 类表 0 个，可核对因子行 0 行；另有测试类表 9 个",
    "meets_standard": true,
    "std_state": "test",
@@ -21544,12 +21275,6 @@
    "file": "[8]东方证券-高波动风格强势.pdf",
    "url": "https://file.iyanbao.com/pdf/fb639-e8b3830e-4d15-4a4f-bda9-4135a4ed98d5.pdf",
    "factor_note": "短期反转与波动风格跟踪；含因子近期多空与 IC 表现",
-   "overrides": {
-    "institution": 8.0,
-    "reputation": 6.0,
-    "reproducibilty": 4.5,
-    "influence": 5.5
-   },
    "pages": 19,
    "sha256": "afb38542690ba02d",
    "ic_tables": [],
@@ -21632,11 +21357,6 @@
    "file": "[2]王熙-A股市场的时变多因子模型.pdf",
    "url": "https://xbgjxt.swu.edu.cn/data/article/preview-pdf?doi=10.13718/j.cnki.xdsk.2022.06.012",
    "factor_note": "时变β与多因子收益的时变特征；正文以模型估计为主，无逐因子 IC/ICIR 表",
-   "overrides": {
-    "institution": 6.0,
-    "reputation": 5.0,
-    "influence": 4.0
-   },
    "pages": 16,
    "sha256": "2490410ef935ef15",
    "ic_tables": [],
@@ -22905,13 +22625,6 @@
    "file": null,
    "url": "https://tushare.pro/document/2?doc_id=485",
    "factor_note": "因子字段定义与口径说明；不含 IC/ICIR 测试结果",
-   "overrides": {
-    "institution": 5.0,
-    "reputation": 5.0,
-    "reproducibilty": 2.0,
-    "transparency": 5.0,
-    "influence": 6.0
-   },
    "pages": 0,
    "sha256": "",
    "ic_tables": [],
@@ -23047,12 +22760,6 @@
    "file": null,
    "url": "https://stock.finance.sina.com.cn/stock/view/paper.php?symbol=sh000001&reportid=761938949187",
    "factor_note": "多因子框架综述；IC/ICIR 仅作方法示例，无逐因子测试表",
-   "overrides": {
-    "institution": 7.5,
-    "reputation": 6.0,
-    "reproducibilty": 4.0,
-    "influence": 5.0
-   },
    "pages": 0,
    "sha256": "",
    "ic_tables": [],
@@ -24298,10 +24005,30 @@
  ],
  "rubric": {
   "version": "v2",
-  "weights": {
-   "reproducibilty": 0.6,
-   "rank": 0.4
+  "note": "华泰多因子11 仅作参考样例，非硬性门槛",
+  "reproducibilty": {
+   "weight": 0.6,
+   "items": {
+    "公式/构造": 2.0,
+    "数据口径": 1.5,
+    "样本期/市场": 1.5,
+    "IC/ICIR": 3.0,
+    "分层/多空": 1.0,
+    "交易成本": 1.0
+   }
   },
-  "note": "华泰多因子11 仅作参考样例，非硬性门槛"
+  "rank": {
+   "weight": 0.4,
+   "source": "rank_table.json：券商=新财富金融工程前五；高校=QS 区间；期刊=档位；查不到记 0"
+  },
+  "caps": [
+   "无 IC/ICIR 数值 → 等级最高 B",
+   "未取得原文 PDF → 可复现性上限 6 分"
+  ],
+  "grades": {
+   "A": 80,
+   "B": 65,
+   "C": 45
+  }
  }
 }

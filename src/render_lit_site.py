@@ -166,8 +166,9 @@ function render(){
     `共 <b>${E.length}</b> 篇文献 · 含 IC 测试表 <b>${nIC}</b> 篇 · 含 IC/ICIR 表 <b>${nICIR}</b> 篇 · 符合收录标准（有 IC/ICIR 表）<b>${nStd}</b> 篇 · 仅有结果表（非 IC 口径）<b>${nTest}</b> 篇 · 表格为图片 <b>${nImg}</b> 篇 · 解析降级 <b>${nDeg}</b> 篇 · 仅有链接/平台定义 <b>${E.filter(e=>e.std_state==='link').length}</b> 条 · 原始 PDF 可直接打开 · 生成于 ${esc(D.generated_at)}`;
   const w=D.weights, pc=k=>Math.round(w[k]*100);
   document.getElementById('rule').innerHTML=
-    `<b>可信度加权</b>（满分 100）= 机构层级 ${pc('institution')}% + 学术/产业声望 ${pc('reputation')}% + `+
-    `可复现性 ${pc('reproducibilty')}% + 方法透明度 ${pc('transparency')}% + 影响力 ${pc('influence')}%。`+
+    `<b>可信度加权</b>（满分 100）= 可复现性 ${pc('reproducibilty')}% + 排名项 ${pc('rank')}%：`+
+    `可复现性按六项清单逐条判定（公式/数据口径/样本期/IC-ICIR/分层多空/成本），`+
+    `排名项查档位表（券商=新财富金融工程前五、高校=QS 区间、期刊=档位），查不到记 0。`+
     `　评分标准参照：<b>${esc(D.standard)}</b>——要求给出因子介绍与 IC / ICIR 排名，而非仅罗列因子。 `+
     `点任意一行展开因子测试结果与评分明细。`;
   document.getElementById('cnt').innerHTML=`<span class="chip">显示 <b>${r.length}</b> 篇</span>`;
@@ -197,7 +198,7 @@ function render(){
       <td class="num"><span class="grade g${g}">${g}</span> <span class="score">${e.credibility.score==null?'—':e.credibility.score.toFixed(1)}</span></td>
       <td>${e.file_published? `<a href="${encodeURI(e.file_published)}" download onclick="event.stopPropagation()">PDF</a>`:'—'}</td></tr>`;
     const comp=(e.credibility&&e.credibility.components)||{};
-    const compTxt=Object.keys(comp).map(k=>`${({institution:'机构',reputation:'声望',reproducibilty:'可复现',transparency:'透明度',influence:'影响力'})[k]} ${comp[k]}`).join(' · ');
+    const compTxt=Object.keys(comp).map(k=>`${({reproducibilty:'可复现性',rank:'排名项'})[k]||k} ${comp[k]}`).join(' · ');
     let tabs='';
     (e.ic_tables||[]).slice(0,3).forEach(t=>{
       tabs+=`<div style="margin-top:8px"><b style="font-size:11.5px">p${t.page} · ${esc(t.caption)}</b>
@@ -310,9 +311,7 @@ def write_readme(lib: dict) -> Path:
         mb=sum((e.get("size") or 0) for e in E) / 1024 / 1024,
         rows=sum(e.get("factor_rows", 0) for e in E),
         gen=lib["generated_at"],
-        w0=round(w["institution"] * 100), w1=round(w["reputation"] * 100),
-        w2=round(w["reproducibilty"] * 100), w3=round(w["transparency"] * 100),
-        w4=round(w["influence"] * 100),
+        w2=round(w.get("reproducibilty", 0.6) * 100), w4=round(w.get("rank", 0.4) * 100),
         byinst="、".join(f"{k} {v}" for k, v in byi.most_common()),
         bygrade="、".join(f"{k} {byg[k]} 篇" for k in ("A", "B", "C", "D") if byg[k]),
     )

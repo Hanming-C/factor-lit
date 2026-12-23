@@ -161,6 +161,9 @@ def main() -> None:
         if grade == "A" and not e.get("n_ic_tables"):
             grade = "B"
             capped = True
+        e.pop("transparency_hits", None)   # 五维时代的原始命中记录，已由 repro_items 取代
+        e.pop("overrides", None)      # 五维时代的机构/声望覆盖值，已废弃，不再保留
+        e.pop("_comp", None)
         e["credibility"] = {
             "score": score, "grade": grade,
             "components": {"reproducibilty": repro, "rank": rank},
@@ -173,6 +176,17 @@ def main() -> None:
         }
         rows.append(e)
 
+    lit["weights"] = {"reproducibilty": 0.6, "rank": 0.4}
+    lit["rubric"] = {
+        "version": "v2",
+        "note": "华泰多因子11 仅作参考样例，非硬性门槛",
+        "reproducibilty": {"weight": 0.6, "items": {
+            "公式/构造": 2.0, "数据口径": 1.5, "样本期/市场": 1.5,
+            "IC/ICIR": 3.0, "分层/多空": 1.0, "交易成本": 1.0}},
+        "rank": {"weight": 0.4, "source": "rank_table.json：券商=新财富金融工程前五；高校=QS 区间；期刊=档位；查不到记 0"},
+        "caps": ["无 IC/ICIR 数值 → 等级最高 B", "未取得原文 PDF → 可复现性上限 6 分"],
+        "grades": {"A": 80, "B": 65, "C": 45},
+    }
     dist = Counter(x["credibility"]["grade"] for x in rows)
     print(f"重算 {len(rows)} 条：A{dist['A']} B{dist['B']} C{dist['C']} D{dist['D']}")
     print(f"就业平均分 {sum(x['credibility']['score'] for x in rows)/len(rows):.1f}")
