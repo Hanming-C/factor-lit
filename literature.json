@@ -2764,7 +2764,8 @@
    "n_factors": 0,
    "url_alts": [
     "https://crm.htsc.com.cn/doc/2019/10750101/dae9cd9e-c2cd-4f05-bb6c-e5ac8d216d3d.pdf"
-   ]
+   ],
+   "url": "https://raw.githubusercontent.com/Hanming-C/factor-lit/main/pdf/%E5%8D%8E%E6%B3%B0%E9%87%91%E5%B7%A5_%E5%A4%9A%E5%9B%A0%E5%AD%9011-%E5%8D%8E%E6%B3%B0%E5%8D%95%E5%9B%A0%E5%AD%90%E6%B5%8B%E8%AF%95%E4%B9%8B%E6%B5%B7%E9%87%8F%E6%8A%80%E6%9C%AF%E5%9B%A0%E5%AD%9020190521.pdf"
   },
   {
    "id": "HT-人工智能21-人工智能21",
@@ -24197,7 +24198,7 @@
    "date": "2026-12-24",
    "type": "平台文档",
    "factor_note": "",
-   "url": "https://joinquant.com/data/dict/technicalanalysis",
+   "url": "https://www.joinquant.com/data/dict/technicalanalysis",
    "pages": 0,
    "sha256": "",
    "size": 0,
