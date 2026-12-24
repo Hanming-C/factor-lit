@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 14:29",
+ "generated_at": "2026-12-24 14:38",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "reproducibilty": 0.6,
@@ -24197,6 +24197,70 @@
    "type": "平台文档",
    "factor_note": "",
    "url": "https://joinquant.com/data/dict/technicalanalysis",
+   "pages": 0,
+   "sha256": "",
+   "size": 0,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 24.0,
+    "grade": "D",
+    "meets_standard": false,
+    "components": {
+     "reproducibilty": 4.0,
+     "rank": 0.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "n_factors": 0
+  },
+  {
+   "id": "ADD-202612241438",
+   "title": "Barra China Equity Model (CNE5) Descriptor Details — 10 个风格因子与 21 个描述子定义",
+   "series": "",
+   "institution": "MSCI Barra",
+   "authors": [],
+   "date": "2013-09-01",
+   "type": "方法论文档",
+   "factor_note": "",
+   "url": "https://zhiqiang.org/media/images/notes/202106/ea021009818156021bdc3e00d100b151.pdf",
+   "pages": 5,
+   "sha256": "58b99fd730b1d447",
+   "size": 194835,
+   "n_tables": 0,
+   "n_ic_tables": 0,
+   "n_icir_tables": 0,
+   "factor_rows": 0,
+   "ic_tables": [],
+   "meets_standard": false,
+   "std_state": "none",
+   "credibility": {
+    "score": 24.0,
+    "grade": "D",
+    "meets_standard": false,
+    "components": {
+     "reproducibilty": 4.0,
+     "rank": 0.0
+    },
+    "note": "无 IC/ICIR 测试表：按收录标准仅作背景资料"
+   },
+   "n_factors": 0
+  },
+  {
+   "id": "ADD-202612241438",
+   "title": "聚宽因子分析库 README（VOL5 等换手率家族定义与取数示例）",
+   "series": "",
+   "institution": "聚宽 JoinQuant",
+   "authors": [],
+   "date": "2026-12-24",
+   "type": "平台文档",
+   "factor_note": "",
+   "url": "https://raw.githubusercontent.com/JoinQuant/jqfactor_analyzer/master/README.md",
    "pages": 0,
    "sha256": "",
    "size": 0,

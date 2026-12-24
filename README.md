@@ -2,10 +2,10 @@
 
 站点：**https://hanming-c.github.io/factor-lit/**
 
-- 来源 **98** 条；分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、表格为图片 **7** 篇、背景资料 **22** 篇；另有仅链接/平台定义的来源条目，由 `src/sync_sources.py` 从因子字典自动同步。
-- 原文 PDF **65** 份，合计 **140.3 MB**（位于 `pdf/` 目录）
+- 来源 **100** 条；分档：符合（有 IC/ICIR 表）**20** 篇、有结果表但非 IC 口径 **4** 篇、表格为图片 **7** 篇、背景资料 **24** 篇；另有仅链接/平台定义的来源条目，由 `src/sync_sources.py` 从因子字典自动同步。
+- 原文 PDF **65** 份，合计 **140.5 MB**（位于 `pdf/` 目录）
 - 因子测试可核对行数 **1798** 行
-- 生成时间：2026-12-24 14:29
+- 生成时间：2026-12-24 14:38
 
 ## 收录标准
 
@@ -49,6 +49,6 @@ python3 ~/Desktop/agentmatrix-research/scripts/lit/publish_library.py
 
 ## 统计
 
-按机构：华泰证券金融工程 41、西南证券金融工程 3、东吴证券金融工程 2、聚宽 JoinQuant 2、未核实（arXiv 无机构标注） 2、海通证券金工 1、中金公司 2026-12-04 1、New York University 1、申万宏源金工 1、国泰君安证券金融工程 1、University of Chicago, Booth School of Business 1、King's College London / University of Cambridge 1、CUHK & Hankuk Univ. of Foreign Studies 1、延世大学（Yonsei University）商学院 1、方正证券 2026-11-29 1、东方证券金工 1、清华大学经济管理学院 1、Boston University 1、浙商证券金工 1、Journal of Financial Economics 1、申万宏源 2026-12-04 1、Humboldt-Universität zu Berlin / University of Copenhagen 1、NBER Working Paper 1、香港中文大学商学院金融系 1、西南大学学报（自然科学版） 1、Singapore Management University 1、Investment Analysts Journal 2026 1、开源证券 2026-11-30 1、Financial Economics Research 2026, 3(8)，Yuanyu Hao 1、Indian Institute of Technology Guwahati 1、浙江理工大学 / 西交利物浦大学 1、Baylor University, Hankamer School of Business 1、Central Connecticut State University / University of Hartford / University of Idaho 1、UC San Diego / CUHK / Washington University in St. Louis 1、国信证券 2026-12-06 1、NBER Working Paper 35178 1、DEIS 2026（ACM） 1、通达信 1、MSCI Barra 1、RQData / Quant API 1、聚宽 / 掘金 1、哈尔滨工业大学 & 中国科学技术大学，arXiv:2610.14959 v3，2026-10-15 1、华源证券金融工程 1、山东大学金融研究院 / 中国科学院大学 1、Tushare Pro 官方文档 1、华安证券 2026-12-10 1、Pacific-Basin Finance Journal 2024, vol.85 1、Pacific-Basin Finance Journal 2026, vol.97 1、arXiv:2606.12843，2026-07-20 1、WorldQuant / arXiv 1、Microsoft Qlib 1、arXiv:2611.25732，2026-11-19 1、ICIFDE 2026（Atlantis Press） 1
+按机构：华泰证券金融工程 41、西南证券金融工程 3、聚宽 JoinQuant 3、东吴证券金融工程 2、MSCI Barra 2、未核实（arXiv 无机构标注） 2、海通证券金工 1、中金公司 2026-12-04 1、New York University 1、申万宏源金工 1、国泰君安证券金融工程 1、University of Chicago, Booth School of Business 1、King's College London / University of Cambridge 1、CUHK & Hankuk Univ. of Foreign Studies 1、延世大学（Yonsei University）商学院 1、方正证券 2026-11-29 1、东方证券金工 1、清华大学经济管理学院 1、Boston University 1、浙商证券金工 1、Journal of Financial Economics 1、申万宏源 2026-12-04 1、Humboldt-Universität zu Berlin / University of Copenhagen 1、NBER Working Paper 1、香港中文大学商学院金融系 1、西南大学学报（自然科学版） 1、Singapore Management University 1、Investment Analysts Journal 2026 1、开源证券 2026-11-30 1、Financial Economics Research 2026, 3(8)，Yuanyu Hao 1、Indian Institute of Technology Guwahati 1、浙江理工大学 / 西交利物浦大学 1、Baylor University, Hankamer School of Business 1、Central Connecticut State University / University of Hartford / University of Idaho 1、UC San Diego / CUHK / Washington University in St. Louis 1、国信证券 2026-12-06 1、NBER Working Paper 35178 1、DEIS 2026（ACM） 1、通达信 1、RQData / Quant API 1、聚宽 / 掘金 1、哈尔滨工业大学 & 中国科学技术大学，arXiv:2610.14959 v3，2026-10-15 1、华源证券金融工程 1、山东大学金融研究院 / 中国科学院大学 1、Tushare Pro 官方文档 1、华安证券 2026-12-10 1、Pacific-Basin Finance Journal 2024, vol.85 1、Pacific-Basin Finance Journal 2026, vol.97 1、arXiv:2606.12843，2026-07-20 1、WorldQuant / arXiv 1、Microsoft Qlib 1、arXiv:2611.25732，2026-11-19 1、ICIFDE 2026（Atlantis Press） 1
 
-按可信度分级：A 20 篇、B 38 篇、C 15 篇、D 25 篇
+按可信度分级：A 20 篇、B 38 篇、C 15 篇、D 27 篇
