@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 15:11",
+ "generated_at": "2026-12-25 09:05",
  "standard": "华泰金工 多因子11：华泰单因子测试之海量技术因子（2019-05-21）",
  "weights": {
   "reproducibilty": 0.6,
@@ -20899,7 +20899,7 @@
    "type": "卖方研报（摘要页）",
    "url": "https://finance.sina.com.cn/roll/2026-12-01/doc-inkarnqf2924307.shtml",
    "link_status": "可打开（网页实测）",
-   "n_factors": 2,
+   "n_factors": 1,
    "file": null,
    "file_published": null,
    "pages": null,
